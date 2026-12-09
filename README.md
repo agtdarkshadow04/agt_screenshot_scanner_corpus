@@ -15,8 +15,8 @@ The screenshots carry no metadata beyond what an image needs (colour profile, ga
 timestamps, comments, Exif and XMP were removed without changing a pixel. Strip new screenshots the same way
 before committing them: `python3 -I tools/strip_metadata.py <file>...`.
 
-A contributor can ask for their screenshots to be removed: they are deleted here and kept out of every model
-trained afterwards. Copies others made and this repository's history still hold them.
+Screenshots are published as they are, with any player names the game shows, and once added they are final:
+they are not removed.
 
 ## Layout
 
