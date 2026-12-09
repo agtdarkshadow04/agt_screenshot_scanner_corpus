@@ -59,4 +59,35 @@ game version) and `contributors` when and how each contributor gave permission.
 
 All use the default HUD scale. The game versions vary; the HUD and its values are the same across them.
 
-Still to come: each system's `expected.json` (the values the scanner must read from each screenshot).
+## `expected.json`
+
+Each system's folder holds an `expected.json`: what the scanner must read from each screenshot, and the system's
+record. A screenshot lists only the fields its screen type is a source of (the app's `docs/PLAN.md` §4), as the
+screenshot shows them.
+
+- `system`: the record, filled from the system's own screenshots by the plan's precedence. The name is the
+  current one (after any rename).
+- `screenshots`: one entry per screenshot, by file name:
+  - the fields read from it, in the values below;
+  - `selected` (galaxy maps only): `current` (Current Location), `visited` (Visited) or `other`. A galaxy map
+    often shows a neighbouring system: its fields are that system's;
+  - `unreadable`: fields the screen normally shows but that are cut off or overlapped here; the scanner must
+    leave them empty, not guess;
+  - `unavailable`: fields the game shows as "Data Unavailable"; the scanner must report them as such;
+  - `note`: why a value differs from the record (an old name, a scrolling header), for people only.
+
+| Field | Value |
+| --- | --- |
+| `name`, `region`, `discoverer` | Text exactly as shown |
+| `galaxy` | The galaxy's name without "Galaxy" (`Hyades`) |
+| `portalAddress` | 12 hex digits, planet index first, as captured (`10C5F3545C3E`) |
+| `coordinates` | The booster's `XXXX:YYYY:ZZZZ:SSSS`, without its letter prefix |
+| `stellarClass` | As shown (`G0f`, `M1pf`) |
+| `dominantLifeform` | `Gek`, `Korvax`, `Vy'keen` or `None` (the guide's "The Vy'keen" is `Vy'keen`) |
+| `economy`, `wealth`, `conflict` | The galaxy map's words (`Mining`, `Flourishing`, `Stable`) |
+| `sellPercent`, `buyPercent` | Numbers (`43.1`, `-15.0`) |
+| `water`, `dissonant` | `true` when the galaxy map's distance line shows Water or Dissonant, `false` when it is readable without |
+| `coreDistanceLy` | The light-years under the galaxy map's galaxy, an integer |
+| `planets`, `moons`, `planetNames`, `moonNames` | From the discoveries page |
+| `discoveredAt` | The visor's date and time as ISO 8601 without a time zone (`2026-06-18T02:55`) |
+
