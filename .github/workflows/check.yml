@@ -20,4 +20,4 @@ jobs:
             tools
             */*/expected.json
           sparse-checkout-cone-mode: false
-      - run: python3 tools/check_expected.py
+      - run: python3 tools/check_expected.py --require-all

@@ -84,6 +84,8 @@ def check_system(folder, shots, errors):
         for key, value in entry.items():
             if key not in FIELDS[kind] | COMMON: errors.append(f'{where}: {key} is not read from {kind} screens'); continue
             if key == 'unreadable':
+                if not isinstance(value, list) or not value or len(set(value)) != len(value):
+                    errors.append(f'{where}: unreadable must be a non-empty list of distinct fields'); continue
                 bad = [f for f in value if f not in FIELDS[kind] or f in entry]
                 if bad: errors.append(f'{where}: unreadable lists {bad}')
                 continue
@@ -95,6 +97,13 @@ def check_system(folder, shots, errors):
                 if count in entry and names in entry and entry[count] != len(entry[names]):
                     errors.append(f'{where}: {count} is {entry[count]} but {names} has {len(entry[names])}')
     for key in record.keys() - RECORD: errors.append(f'{rel} system: unknown field {key}')
+    # The system's galaxy, its folder and its screenshots' entries in corpus.json agree.
+    galaxy = folder.parent.name
+    if isinstance(record.get('galaxy'), str) and record['galaxy'].lower() != galaxy:
+        errors.append(f'{rel} system: galaxy {record["galaxy"]!r} is not its folder {galaxy}/')
+    for s in shots:
+        if s['galaxy'] != galaxy or not s['path'].startswith(f'{galaxy}/{folder.name}/'):
+            errors.append(f'{rel}: corpus.json puts {s["path"]} in galaxy {s["galaxy"]}')
     for key, value in record.items(): check_value(key, value, f'{rel} system', errors)
     # The record holds, for each field, a value from its highest-precedence source that shows it.
     for field, sources in PRECEDENCE.items():

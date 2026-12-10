@@ -46,8 +46,8 @@ corpus.json
 
 One entry per screenshot: `path`, `originalName` (the contributor's file name), `galaxy`, `system`,
 `screenType`, `contributor`, `setup`, `width`, `height`, `crop` (a part of a screen, not a whole capture) and `use`:
-`test` and `train`; `train` only for crops, which the recognizer learns from but the reading pipeline is not tested
-on; empty for screen types the scanner does not read. `setups` holds each setup (platform, resolution, HUD scale,
+`test` and `train`; `train` only for crops and for galaxy maps that show another system, which the recognizer learns
+from but the reading pipeline is not tested on; empty for screen types the scanner does not read. `setups` holds each setup (platform, resolution, HUD scale,
 game version, and the visor's `dateFormat` once known, such as `M/D/YYYY`) and `contributors` the galaxies each contributor's screenshots come from and when and how they gave permission.
 
 | Setup | Contributor | Screenshots |
