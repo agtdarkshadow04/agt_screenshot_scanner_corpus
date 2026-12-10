@@ -24,7 +24,8 @@
       "width": 2560,
       "height": 1440,
       "hudScale": "default",
-      "gameVersion": "Varied; the HUD and its values are the same across the versions used"
+      "gameVersion": "Varied; the HUD and its values are the same across the versions used",
+      "dateFormat": "M/D/YYYY"
     },
     "pc-1920x1080": {
       "platform": "pc",
@@ -2801,7 +2802,6 @@
       "crop": false,
       "setup": "pc-2560x1440",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2817,7 +2817,6 @@
       "crop": false,
       "setup": "pc-2560x1440",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2833,7 +2832,6 @@
       "crop": false,
       "setup": "pc-2560x1440",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2849,7 +2847,6 @@
       "crop": false,
       "setup": "pc-2560x1440",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2865,7 +2862,6 @@
       "crop": false,
       "setup": "pc-2560x1440",
       "use": [
-        "test",
         "train"
       ]
     },

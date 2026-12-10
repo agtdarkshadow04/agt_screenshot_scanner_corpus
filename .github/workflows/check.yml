@@ -1,0 +1,23 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  expected:
+    name: expected.json
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            corpus.json
+            tools
+            */*/expected.json
+          sparse-checkout-cone-mode: false
+      - run: python3 tools/check_expected.py

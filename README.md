@@ -48,7 +48,7 @@ One entry per screenshot: `path`, `originalName` (the contributor's file name), 
 `screenType`, `contributor`, `setup`, `width`, `height`, `crop` (a part of a screen, not a whole capture) and `use`:
 `test` and `train`; `train` only for crops, which the recognizer learns from but the reading pipeline is not tested
 on; empty for screen types the scanner does not read. `setups` holds each setup (platform, resolution, HUD scale,
-game version) and `contributors` when and how each contributor gave permission.
+game version, and the visor's `dateFormat` once known, such as `M/D/YYYY`) and `contributors` when and how each contributor gave permission.
 
 | Setup | Contributor | Screenshots |
 | --- | --- | ---: |
@@ -63,18 +63,21 @@ All use the default HUD scale. The game versions vary; the HUD and its values ar
 
 Each system's folder holds an `expected.json`: what the scanner must read from each screenshot, and the system's
 record. A screenshot lists only the fields its screen type is a source of (the app's `docs/PLAN.md` §4), as the
-screenshot shows them.
+screenshot shows them. `python3 tools/check_expected.py` checks every file (CI runs it).
 
 - `system`: the record, filled from the system's own screenshots by the plan's precedence. The name is the
   current one (after any rename).
-- `screenshots`: one entry per screenshot, by file name:
+- `status` (in `system`): `abandoned` or `uncharted`, left out for a normal system. An Abandoned system's map
+  shows the race as "Korvax (Abandoned)" (`dominantLifeform` is the race), an Uncharted system's has no Race or
+  Conflict row. Both show the sell and buy percentages but no economy, wealth or conflict, so those are absent.
+- `screenshots`: one entry for every screenshot the corpus test uses (`use` includes `test`), by file name:
   - the fields read from it, in the values below;
-  - `selected` (galaxy maps only): `current` (Current Location), `visited` (Visited) or `other`. A galaxy map
-    often shows a neighbouring system: its fields are that system's;
-  - `unreadable`: fields the screen normally shows but that are cut off or overlapped here; the scanner must
-    leave them empty, not guess;
-  - `unavailable`: fields the game shows as "Data Unavailable"; the scanner must report them as such;
+  - `selected` (galaxy maps only): `current` (Current Location) or `visited` (Visited);
+  - `unreadable`: fields the screen should show but that are cut off or overlapped here; the scanner must leave
+    them empty, not guess;
   - `note`: why a value differs from the record (an old name, a scrolling header), for people only.
+- **Galaxy maps:** a map counts for a system only when its panel shows that system, as "(Current Location)" or
+  "(Visited)". A map that shows another system has no entry, and its `use` in `corpus.json` is `["train"]`.
 
 | Field | Value |
 | --- | --- |
@@ -87,7 +90,7 @@ screenshot shows them.
 | `economy`, `wealth`, `conflict` | The galaxy map's words (`Mining`, `Flourishing`, `Stable`) |
 | `sellPercent`, `buyPercent` | Numbers (`43.1`, `-15.0`) |
 | `water`, `dissonant` | `true` when the galaxy map's distance line shows Water or Dissonant, `false` when it is readable without |
-| `coreDistanceLy` | The light-years under the galaxy map's galaxy, an integer |
+| `coreDistanceLy` | The light-years under the galaxy map's galaxy, an integer, from the system's own map. Approximate: it follows the map's view |
 | `planets`, `moons`, `planetNames`, `moonNames` | From the discoveries page |
-| `discoveredAt` | The visor's date and time as ISO 8601 without a time zone (`2026-06-18T02:55`) |
+| `discoveredAt` | The visor's date and time as ISO 8601 without a time zone (`2026-06-18T02:55`), read in the setup's `dateFormat` (`corpus.json`) |
 
