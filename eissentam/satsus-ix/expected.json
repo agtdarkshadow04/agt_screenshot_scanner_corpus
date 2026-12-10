@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Satsus IX ETF",
+    "galaxy": "Eissentam",
+    "portalAddress": "116AF9004001",
+    "coordinates": "0800:0078:0803:016A",
+    "region": "Stvard",
+    "stellarClass": "F8",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Mining",
+    "wealth": "Developing",
+    "sellPercent": 73.1,
+    "buyPercent": -21.5,
+    "conflict": "Unstable",
+    "water": false,
+    "dissonant": true,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Sotant",
+      "Aius",
+      "Lehamn Alpha",
+      "Boyllisso Uura",
+      "Elaikas",
+      "Yutcholas XVII"
+    ],
+    "moonNames": [],
+    "discoverer": "Bufalo04",
+    "discoveredAt": "2017-10-27T12:22"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "Bufalo04",
+      "discoveredAt": "2017-10-27T12:22"
+    },
+    "discoveries-1.png": {
+      "name": "AGT Satsus IX ETF",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Sotant",
+        "Aius",
+        "Lehamn Alpha",
+        "Boyllisso Uura",
+        "Elaikas",
+        "Yutcholas XVII"
+      ],
+      "moonNames": []
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "AGT Satsus IX ETF",
+      "galaxy": "Eissentam",
+      "region": "Stvard",
+      "stellarClass": "F8",
+      "water": false,
+      "dissonant": true,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Mining",
+      "wealth": "Developing",
+      "conflict": "Unstable",
+      "sellPercent": 73.1,
+      "buyPercent": -21.5,
+      "unreadable": [
+        "coreDistanceLy"
+      ],
+      "note": "Neighbouring systems' labels cover the core distance"
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "116AF9004001",
+      "galaxy": "Eissentam"
+    }
+  }
+}

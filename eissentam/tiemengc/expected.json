@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Tiemengc ETF",
+    "galaxy": "Eissentam",
+    "portalAddress": "1199F3009FFE",
+    "coordinates": "07FD:0072:0808:0199",
+    "region": "Nehsie",
+    "stellarClass": "G0p",
+    "dominantLifeform": "Vy'keen",
+    "economy": "High Tech",
+    "wealth": "Black Market",
+    "sellPercent": 42.9,
+    "buyPercent": -25.7,
+    "conflict": "Pirate Controlled",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 6417,
+    "planets": 2,
+    "moons": 0,
+    "planetNames": [
+      "Cela Prime",
+      "Shnun Q32"
+    ],
+    "moonNames": [],
+    "discoverer": "Bufalo04",
+    "discoveredAt": "2020-11-20T12:43"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "Bufalo04",
+      "discoveredAt": "2020-11-20T12:43"
+    },
+    "discoveries-1.png": {
+      "name": "AGT Tiemengc ETF",
+      "planets": 2,
+      "moons": 0,
+      "planetNames": [
+        "Cela Prime",
+        "Shnun Q32"
+      ],
+      "moonNames": []
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "AGT Tiemengc ETF",
+      "galaxy": "Eissentam",
+      "region": "Nehsie",
+      "stellarClass": "G0p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "High Tech",
+      "wealth": "Black Market",
+      "conflict": "Pirate Controlled",
+      "sellPercent": 42.9,
+      "buyPercent": -25.7,
+      "coreDistanceLy": 6417
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "1199F3009FFE",
+      "galaxy": "Eissentam"
+    },
+    "photo-mode-2.png": {
+      "portalAddress": "1199F3009FFE",
+      "galaxy": "Eissentam"
+    }
+  }
+}

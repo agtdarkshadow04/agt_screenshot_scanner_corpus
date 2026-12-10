@@ -39,14 +39,16 @@
       "width": 1920,
       "height": 1200,
       "hudScale": "default",
-      "gameVersion": "Varied; the HUD and its values are the same across the versions used"
+      "gameVersion": "Varied; the HUD and its values are the same across the versions used",
+      "dateFormat": "M/D/YYYY"
     },
     "xbox-1920x1080": {
       "platform": "xbox",
       "width": 1920,
       "height": 1080,
       "hudScale": "default",
-      "gameVersion": "Varied; the HUD and its values are the same across the versions used"
+      "gameVersion": "Varied; the HUD and its values are the same across the versions used",
+      "dateFormat": "M/D/YYYY"
     }
   },
   "screenTypes": {
@@ -120,7 +122,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -136,7 +137,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -152,7 +152,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -168,7 +167,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -248,7 +246,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -264,7 +261,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -280,7 +276,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -296,7 +291,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -469,7 +463,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -485,7 +478,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -501,7 +493,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -517,7 +508,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -639,7 +629,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -655,7 +644,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -671,7 +659,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -687,7 +674,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -809,7 +795,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -825,7 +810,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -841,7 +825,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -857,7 +840,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -966,7 +948,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -982,7 +963,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -998,7 +978,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1014,7 +993,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1229,7 +1207,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1245,7 +1222,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1261,7 +1237,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1277,7 +1252,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1357,7 +1331,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1373,7 +1346,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1389,7 +1361,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1405,7 +1376,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1578,7 +1548,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1594,7 +1563,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1610,7 +1578,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1626,7 +1593,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1706,7 +1672,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1722,7 +1687,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1738,7 +1702,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1754,7 +1717,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1834,7 +1796,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1850,7 +1811,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1866,7 +1826,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -1882,7 +1841,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2004,7 +1962,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2020,7 +1977,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2036,7 +1992,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2052,7 +2007,6 @@
       "crop": false,
       "setup": "xbox-1920x1080",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2161,7 +2115,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2177,7 +2130,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2193,7 +2145,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2209,7 +2160,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2331,7 +2281,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2347,7 +2296,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2363,7 +2311,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2379,7 +2326,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2616,7 +2562,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2632,7 +2577,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2648,7 +2592,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },
@@ -2664,7 +2607,6 @@
       "crop": false,
       "setup": "pc-1920x1200",
       "use": [
-        "test",
         "train"
       ]
     },

@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Ledaniv ETF",
+    "galaxy": "Eissentam",
+    "portalAddress": "11ECF3009FFE",
+    "coordinates": "07FD:0072:0808:01EC",
+    "region": "Nehsie",
+    "stellarClass": "F5p",
+    "dominantLifeform": "Vy'keen",
+    "economy": "High Tech",
+    "wealth": "Black Market",
+    "sellPercent": 60.5,
+    "buyPercent": -14.4,
+    "conflict": "Pirate Controlled",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 6371,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Rovian II",
+      "Amuelyn Q22",
+      "Haborou IX",
+      "Cestv",
+      "Tayampt XIV",
+      "Ruhil A23"
+    ],
+    "moonNames": [],
+    "discoverer": "AnimalCrackr#374",
+    "discoveredAt": "2026-08-26T20:18"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "AnimalCrackr#374",
+      "discoveredAt": "2026-08-26T20:18"
+    },
+    "discoveries-1.png": {
+      "name": "AGT Ledaniv ETF",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Rovian II",
+        "Amuelyn Q22",
+        "Haborou IX",
+        "Cestv",
+        "Tayampt XIV",
+        "Ruhil A23"
+      ],
+      "moonNames": []
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "Ledaniv",
+      "galaxy": "Eissentam",
+      "region": "Nehsie",
+      "stellarClass": "F5p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "High Tech",
+      "wealth": "Black Market",
+      "conflict": "Pirate Controlled",
+      "sellPercent": 60.5,
+      "buyPercent": -14.4,
+      "coreDistanceLy": 6371,
+      "note": "Taken before the rename reached the galaxy map"
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "11ECF3009FFE",
+      "galaxy": "Eissentam"
+    },
+    "photo-mode-2.png": {
+      "portalAddress": "11ECF3009FFE",
+      "galaxy": "Eissentam"
+    }
+  }
+}

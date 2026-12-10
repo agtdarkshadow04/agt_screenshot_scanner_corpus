@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Toyevsk-Detas ETF",
+    "galaxy": "Eissentam",
+    "portalAddress": "11BEF3009FFE",
+    "coordinates": "07FD:0072:0808:01BE",
+    "region": "Nehsie",
+    "stellarClass": "F7f",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Scientific",
+    "wealth": "Sustainable",
+    "sellPercent": 68.2,
+    "buyPercent": -13.4,
+    "conflict": "Critical",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 6317,
+    "planets": 4,
+    "moons": 0,
+    "planetNames": [
+      "Floy IX",
+      "Roxan Minor",
+      "Selsu Y43",
+      "Hoborde IX"
+    ],
+    "moonNames": [],
+    "discoverer": "Bufalo04",
+    "discoveredAt": "2020-10-01T05:51"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "Bufalo04",
+      "discoveredAt": "2020-10-01T05:51"
+    },
+    "discoveries-1.png": {
+      "name": "AGT Toyevsk-Detas ETF",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Floy IX",
+        "Roxan Minor",
+        "Selsu Y43",
+        "Hoborde IX"
+      ],
+      "moonNames": []
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "AGT Toyevsk-Detas ETF",
+      "galaxy": "Eissentam",
+      "region": "Nehsie",
+      "stellarClass": "F7f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Scientific",
+      "wealth": "Sustainable",
+      "conflict": "Critical",
+      "sellPercent": 68.2,
+      "buyPercent": -13.4,
+      "coreDistanceLy": 6317
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "11BEF3009FFE",
+      "galaxy": "Eissentam"
+    },
+    "photo-mode-2.png": {
+      "portalAddress": "11BEF3009FFE",
+      "galaxy": "Eissentam"
+    }
+  }
+}

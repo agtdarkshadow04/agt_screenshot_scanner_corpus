@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Kazumio-Wuh ETF",
+    "galaxy": "Eissentam",
+    "portalAddress": "10F4F9004001",
+    "coordinates": "0800:0078:0803:00F4",
+    "region": "Stvard",
+    "stellarClass": "G7f",
+    "dominantLifeform": "Gek",
+    "economy": "Manufacturing",
+    "wealth": "Developing",
+    "sellPercent": 70.5,
+    "buyPercent": -21.9,
+    "conflict": "Lawless",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 3212,
+    "planets": 5,
+    "moons": 0,
+    "planetNames": [
+      "Piswi",
+      "Zumin 69/Q5",
+      "Orbrius Wasa",
+      "Nadrone",
+      "Abiylle"
+    ],
+    "moonNames": [],
+    "discoverer": "Bufalo04",
+    "discoveredAt": "2017-10-25T17:29"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "Bufalo04",
+      "discoveredAt": "2017-10-25T17:29"
+    },
+    "discoveries-1.png": {
+      "name": "AGT Kazumio-Wuh ETF",
+      "planets": 5,
+      "moons": 0,
+      "planetNames": [
+        "Piswi",
+        "Zumin 69/Q5",
+        "Orbrius Wasa",
+        "Nadrone",
+        "Abiylle"
+      ],
+      "moonNames": []
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "AGT Kazumio-Wuh ETF",
+      "galaxy": "Eissentam",
+      "region": "Stvard",
+      "stellarClass": "G7f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Manufacturing",
+      "wealth": "Developing",
+      "conflict": "Lawless",
+      "sellPercent": 70.5,
+      "buyPercent": -21.9,
+      "coreDistanceLy": 3212
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "10F4F9004001",
+      "galaxy": "Eissentam"
+    },
+    "photo-mode-2.png": {
+      "portalAddress": "10F4F9004001",
+      "galaxy": "Eissentam"
+    }
+  }
+}

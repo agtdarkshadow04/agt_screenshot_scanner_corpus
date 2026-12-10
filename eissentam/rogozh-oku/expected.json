@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Rogozh-Oku ETF",
+    "galaxy": "Eissentam",
+    "portalAddress": "1060F3009FFE",
+    "coordinates": "07FD:0072:0808:0060",
+    "region": "Nehsie",
+    "stellarClass": "E3pf",
+    "dominantLifeform": "Gek",
+    "economy": "Mining",
+    "wealth": "Promising",
+    "sellPercent": 79.4,
+    "buyPercent": -22.7,
+    "conflict": "Tranquil",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 6331,
+    "planets": 4,
+    "moons": 0,
+    "planetNames": [
+      "Gaclon U17",
+      "Ripo",
+      "Eanett Sigma",
+      "Lupusc Uita"
+    ],
+    "moonNames": [],
+    "discoverer": "AnimalCrackr#374",
+    "discoveredAt": "2026-05-09T22:30"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "AnimalCrackr#374",
+      "discoveredAt": "2026-05-09T22:30"
+    },
+    "discoveries-1.png": {
+      "name": "AGT Rogozh-Oku ETF",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Gaclon U17",
+        "Ripo",
+        "Eanett Sigma",
+        "Lupusc Uita"
+      ],
+      "moonNames": []
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "Rogozh-Oku",
+      "galaxy": "Eissentam",
+      "region": "Nehsie",
+      "stellarClass": "E3pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Mining",
+      "wealth": "Promising",
+      "conflict": "Tranquil",
+      "sellPercent": 79.4,
+      "buyPercent": -22.7,
+      "coreDistanceLy": 6331,
+      "note": "Taken before the rename reached the galaxy map"
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "1060F3009FFE",
+      "galaxy": "Eissentam"
+    },
+    "photo-mode-2.png": {
+      "portalAddress": "1060F3009FFE",
+      "galaxy": "Eissentam"
+    }
+  }
+}

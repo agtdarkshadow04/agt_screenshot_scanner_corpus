@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Derbent-Mon ETF",
+    "galaxy": "Eissentam",
+    "portalAddress": "1165F3009FFE",
+    "coordinates": "07FD:0072:0808:0165",
+    "region": "Nehsie",
+    "stellarClass": "G3p",
+    "dominantLifeform": "Gek",
+    "economy": "Mining",
+    "wealth": "Developing",
+    "sellPercent": 55.1,
+    "buyPercent": -20.6,
+    "conflict": "Unstable",
+    "water": false,
+    "dissonant": false,
+    "coreDistanceLy": 6293,
+    "planets": 5,
+    "moons": 1,
+    "planetNames": [
+      "Cadiss Akoga",
+      "Yimnac III",
+      "Razion Prime",
+      "Toma 81/M5",
+      "Niferra Delta"
+    ],
+    "moonNames": [
+      "Icusethr Omega"
+    ],
+    "discoverer": "AnimalCrackr#374",
+    "discoveredAt": "2026-07-26T17:22"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "AnimalCrackr#374",
+      "discoveredAt": "2026-07-26T17:22"
+    },
+    "discoveries-1.png": {
+      "name": "AGT Derbent-Mon ETF",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Cadiss Akoga",
+        "Yimnac III",
+        "Razion Prime",
+        "Toma 81/M5",
+        "Niferra Delta"
+      ],
+      "moonNames": [
+        "Icusethr Omega"
+      ]
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "Derbent-Mon",
+      "galaxy": "Eissentam",
+      "region": "Nehsie",
+      "stellarClass": "G3p",
+      "water": false,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Mining",
+      "wealth": "Developing",
+      "conflict": "Unstable",
+      "sellPercent": 55.1,
+      "buyPercent": -20.6,
+      "coreDistanceLy": 6293,
+      "note": "Taken before the rename reached the galaxy map"
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "1165F3009FFE",
+      "galaxy": "Eissentam"
+    },
+    "photo-mode-2.png": {
+      "portalAddress": "1165F3009FFE",
+      "galaxy": "Eissentam"
+    }
+  }
+}
