@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Depotk HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1003F3545C3E",
+    "coordinates": "043D:0072:0D44:0003",
+    "region": "Bevais",
+    "stellarClass": "F6p",
+    "dominantLifeform": "Gek",
+    "economy": "Mining",
+    "wealth": "Developing",
+    "sellPercent": 64.4,
+    "buyPercent": -22.4,
+    "conflict": "Relaxed",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662719,
+    "planets": 4,
+    "moons": 2,
+    "planetNames": [
+      "Fujim 46/V9",
+      "Uddessl",
+      "Ievedome Minor",
+      "Oebesse Beta"
+    ],
+    "moonNames": [
+      "Ateosai Gamma",
+      "Auguso"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T19:16"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T19:16"
+    },
+    "discoveries-1.jpg": {
+      "name": "Depotk",
+      "planets": 4,
+      "moons": 2,
+      "planetNames": [
+        "Fujim 46/V9",
+        "Uddessl",
+        "Ievedome Minor",
+        "Oebesse Beta"
+      ],
+      "moonNames": [
+        "Ateosai Gamma",
+        "Auguso"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Depotk HTF",
+      "planets": 4,
+      "moons": 2,
+      "planetNames": [
+        "Fujim 46/V9",
+        "Uddessl",
+        "Ievedome Minor",
+        "Oebesse Beta"
+      ],
+      "moonNames": [
+        "Ateosai Gamma",
+        "Auguso"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Depotk",
+      "region": "Bevais",
+      "stellarClass": "F6p",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Depotk HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F6p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Mining",
+      "wealth": "Developing",
+      "conflict": "Relaxed",
+      "sellPercent": 64.4,
+      "buyPercent": -22.4,
+      "coreDistanceLy": 662719
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1003F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0003"
+    }
+  }
+}

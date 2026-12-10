@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Rucussion HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "117CF3545C3E",
+    "coordinates": "043D:0072:0D44:017C",
+    "region": "Bevais",
+    "stellarClass": "F7",
+    "dominantLifeform": "Korvax",
+    "economy": "Mercantile",
+    "wealth": "Destitute",
+    "sellPercent": 71.1,
+    "buyPercent": -16.7,
+    "conflict": "Alarming",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662668,
+    "planets": 3,
+    "moons": 0,
+    "planetNames": [
+      "Wain",
+      "Xandr",
+      "Ershalt"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T22:29"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T22:29"
+    },
+    "discoveries-1.jpg": {
+      "name": "Rucussion",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Wain",
+        "Xandr",
+        "Ershalt"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Rucussion HTF",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Wain",
+        "Xandr",
+        "Ershalt"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Rucussion",
+      "region": "Bevais",
+      "stellarClass": "F7",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Rucussion HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F7",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Mercantile",
+      "wealth": "Destitute",
+      "conflict": "Alarming",
+      "sellPercent": 71.1,
+      "buyPercent": -16.7,
+      "coreDistanceLy": 662668
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "117CF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:017C"
+    }
+  }
+}

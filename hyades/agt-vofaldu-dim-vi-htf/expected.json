@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Vofaldu-Dim VI HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "118DF3545C3E",
+    "coordinates": "043D:0072:0D44:018D",
+    "region": "Bevais",
+    "stellarClass": "F3p",
+    "dominantLifeform": "Gek",
+    "economy": "High Tech",
+    "wealth": "Satisfactory",
+    "sellPercent": 54.9,
+    "buyPercent": -16.4,
+    "conflict": "Alarming",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662668,
+    "planets": 4,
+    "moons": 0,
+    "planetNames": [
+      "Lowelowyn Gamma",
+      "Inope",
+      "Cukto Delta",
+      "Amdusha II"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T22:25"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T22:25"
+    },
+    "discoveries-1.jpg": {
+      "name": "Vofaldu-Dim VI",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Lowelowyn Gamma",
+        "Inope",
+        "Cukto Delta",
+        "Amdusha II"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Vofaldu-Dim VI HTF",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Lowelowyn Gamma",
+        "Inope",
+        "Cukto Delta",
+        "Amdusha II"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Vofaldu-Dim VI",
+      "region": "Bevais",
+      "stellarClass": "F3p",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Vofaldu-Dim VI HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F3p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "High Tech",
+      "wealth": "Satisfactory",
+      "conflict": "Alarming",
+      "sellPercent": 54.9,
+      "buyPercent": -16.4,
+      "coreDistanceLy": 662668
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "118DF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:018D"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Eltjars HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11A9F3545C3E",
+    "coordinates": "043D:0072:0D44:01A9",
+    "region": "Bevais",
+    "stellarClass": "G9pf",
+    "dominantLifeform": "Gek",
+    "economy": "Scientific",
+    "wealth": "Developing",
+    "sellPercent": 79.0,
+    "buyPercent": -20.5,
+    "conflict": "Unstable",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662649,
+    "planets": 5,
+    "moons": 0,
+    "planetNames": [
+      "Aviusa Iryug",
+      "Udaperon",
+      "Sebel Beta",
+      "Ohamain V",
+      "Olosse Major"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T23:56"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T23:56"
+    },
+    "discoveries-1.jpg": {
+      "name": "Eltjars",
+      "planets": 5,
+      "moons": 0,
+      "planetNames": [
+        "Aviusa Iryug",
+        "Udaperon",
+        "Sebel Beta",
+        "Ohamain V",
+        "Olosse Major"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Eltjars HTF",
+      "planets": 5,
+      "moons": 0,
+      "planetNames": [
+        "Aviusa Iryug",
+        "Udaperon",
+        "Sebel Beta",
+        "Ohamain V",
+        "Olosse Major"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Eltjars",
+      "region": "Bevais",
+      "stellarClass": "G9pf",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Eltjars HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G9pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Scientific",
+      "wealth": "Developing",
+      "conflict": "Unstable",
+      "sellPercent": 79.0,
+      "buyPercent": -20.5,
+      "coreDistanceLy": 662649
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11A9F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01A9"
+    }
+  }
+}

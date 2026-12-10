@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Dadrafh-Hexam HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11E3F3545C3E",
+    "coordinates": "043D:0072:0D44:01E3",
+    "region": "Bevais",
+    "stellarClass": "G1",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Scientific",
+    "wealth": "Low Supply",
+    "sellPercent": 47.3,
+    "buyPercent": -13.4,
+    "conflict": "Critical",
+    "water": false,
+    "dissonant": true,
+    "coreDistanceLy": 662656,
+    "planets": 4,
+    "moons": 0,
+    "planetNames": [
+      "Etusal B29",
+      "Regin Tau",
+      "Opoll",
+      "Nionio I20"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T22:50"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T22:50"
+    },
+    "discoveries-1.jpg": {
+      "name": "Dadrafh-Hexam",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Etusal B29",
+        "Regin Tau",
+        "Opoll",
+        "Nionio I20"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Etusal B29",
+        "Regin Tau",
+        "Opoll",
+        "Nionio I20"
+      ],
+      "moonNames": [],
+      "unreadable": [
+        "name"
+      ],
+      "note": "The header and the highlighted list row both scroll the long name; neither shows it whole"
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Dadrafh-Hexam",
+      "region": "Bevais",
+      "stellarClass": "G1",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Dadrafh-Hexam HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G1",
+      "water": false,
+      "dissonant": true,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Scientific",
+      "wealth": "Low Supply",
+      "conflict": "Critical",
+      "sellPercent": 47.3,
+      "buyPercent": -13.4,
+      "coreDistanceLy": 662656
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11E3F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01E3"
+    }
+  }
+}

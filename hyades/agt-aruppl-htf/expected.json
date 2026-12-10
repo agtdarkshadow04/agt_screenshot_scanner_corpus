@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Aruppl HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "10FDF3545C3E",
+    "coordinates": "043D:0072:0D44:00FD",
+    "region": "Bevais",
+    "stellarClass": "F4p",
+    "dominantLifeform": "Gek",
+    "economy": "High Tech",
+    "wealth": "Adequate",
+    "sellPercent": 56.5,
+    "buyPercent": -12.1,
+    "conflict": "Formidable",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662682,
+    "planets": 4,
+    "moons": 0,
+    "planetNames": [
+      "Heff VII",
+      "Pitela VIII",
+      "Miboku 44/Z3",
+      "Terno XVIII"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:07"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:07"
+    },
+    "discoveries-1.jpg": {
+      "name": "Aruppl",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Heff VII",
+        "Pitela VIII",
+        "Miboku 44/Z3",
+        "Terno XVIII"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Aruppl HTF",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Heff VII",
+        "Pitela VIII",
+        "Miboku 44/Z3",
+        "Terno XVIII"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "unreadable": [
+        "name"
+      ],
+      "region": "Bevais",
+      "stellarClass": "F4p",
+      "dominantLifeform": "Gek",
+      "note": "The mouse cursor covers the name"
+    },
+    "galaxy-map-6.jpg": {
+      "selected": "current",
+      "name": "AGT Aruppl HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F4p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "High Tech",
+      "wealth": "Adequate",
+      "conflict": "Formidable",
+      "sellPercent": 56.5,
+      "buyPercent": -12.1,
+      "coreDistanceLy": 662682
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "10FDF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:00FD"
+    }
+  }
+}

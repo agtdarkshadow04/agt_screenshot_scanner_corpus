@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Erjoit II HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1097F3545C3E",
+    "coordinates": "043D:0072:0D44:0097",
+    "region": "Bevais",
+    "stellarClass": "G3",
+    "dominantLifeform": "Gek",
+    "economy": "Power Generation",
+    "wealth": "Developing",
+    "sellPercent": 55.4,
+    "buyPercent": -20.5,
+    "conflict": "Lawless",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662708,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Tonda 39/E2",
+      "Audermo",
+      "Ansh",
+      "Uehill III",
+      "Stjorgon",
+      "Bebini XVIII"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T19:23"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T19:23"
+    },
+    "discoveries-1.jpg": {
+      "name": "Erjoit II",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Tonda 39/E2",
+        "Audermo",
+        "Ansh",
+        "Uehill III",
+        "Stjorgon",
+        "Bebini XVIII"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Erjoit II HTF",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Tonda 39/E2",
+        "Audermo",
+        "Ansh",
+        "Uehill III",
+        "Stjorgon",
+        "Bebini XVIII"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Erjoit II",
+      "region": "Bevais",
+      "stellarClass": "G3",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Erjoit II HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G3",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Power Generation",
+      "wealth": "Developing",
+      "conflict": "Lawless",
+      "sellPercent": 55.4,
+      "buyPercent": -20.5,
+      "coreDistanceLy": 662708
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1097F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0097"
+    }
+  }
+}

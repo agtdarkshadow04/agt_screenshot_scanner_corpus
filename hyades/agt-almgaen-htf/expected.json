@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Almgaen HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "10A1F3545C3E",
+    "coordinates": "043D:0072:0D44:00A1",
+    "region": "Bevais",
+    "stellarClass": "G5p",
+    "dominantLifeform": "Vy'keen",
+    "economy": "High Tech",
+    "wealth": "Promising",
+    "sellPercent": 61.1,
+    "buyPercent": -22.6,
+    "conflict": "At War",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662868,
+    "planets": 5,
+    "moons": 1,
+    "planetNames": [
+      "Boythelxi",
+      "Yinsh",
+      "Erdinn A4",
+      "Lewaukeenra Anzai",
+      "Eporpoin XIX"
+    ],
+    "moonNames": [
+      "Ebbie XII"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T17:50"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T17:50"
+    },
+    "discoveries-1.jpg": {
+      "name": "Almgaen",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Boythelxi",
+        "Yinsh",
+        "Erdinn A4",
+        "Lewaukeenra Anzai",
+        "Eporpoin XIX"
+      ],
+      "moonNames": [
+        "Ebbie XII"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Almgaen HTF",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Boythelxi",
+        "Yinsh",
+        "Erdinn A4",
+        "Lewaukeenra Anzai",
+        "Eporpoin XIX"
+      ],
+      "moonNames": [
+        "Ebbie XII"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Almgaen",
+      "region": "Bevais",
+      "stellarClass": "G5p",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Almgaen HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G5p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "High Tech",
+      "wealth": "Promising",
+      "conflict": "At War",
+      "sellPercent": 61.1,
+      "buyPercent": -22.6,
+      "coreDistanceLy": 662868
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "10A1F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:00A1"
+    }
+  }
+}

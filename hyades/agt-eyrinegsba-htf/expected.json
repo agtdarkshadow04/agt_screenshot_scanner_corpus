@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Eyrinegsba HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11B3F3545C3E",
+    "coordinates": "043D:0072:0D44:01B3",
+    "region": "Bevais",
+    "status": "abandoned",
+    "stellarClass": "E1f",
+    "dominantLifeform": "Vy'keen",
+    "sellPercent": 40.9,
+    "buyPercent": -27.2,
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662680,
+    "planets": 3,
+    "moons": 1,
+    "planetNames": [
+      "Giru Major",
+      "Runusca Major",
+      "Bulwells Gamma"
+    ],
+    "moonNames": [
+      "Chdalump V"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-26T19:49"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-26T19:49"
+    },
+    "discoveries-1.jpg": {
+      "name": "Eyrinegsba",
+      "planets": 3,
+      "moons": 1,
+      "planetNames": [
+        "Giru Major",
+        "Runusca Major",
+        "Bulwells Gamma"
+      ],
+      "moonNames": [
+        "Chdalump V"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Eyrinegsba HTF",
+      "planets": 3,
+      "moons": 1,
+      "planetNames": [
+        "Giru Major",
+        "Runusca Major",
+        "Bulwells Gamma"
+      ],
+      "moonNames": [
+        "Chdalump V"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Eyrinegsba",
+      "region": "Bevais",
+      "stellarClass": "E1f",
+      "note": "Taken before the rename reached the exploration guide; an abandoned system's guide shows \"[EVACUATED]\" as its lifeform"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Eyrinegsba HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "E1f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "sellPercent": 40.9,
+      "buyPercent": -27.2,
+      "coreDistanceLy": 662680
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11B3F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01B3"
+    }
+  }
+}

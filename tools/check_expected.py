@@ -98,6 +98,16 @@ def check_system(folder, shots, errors):
     for key, value in record.items(): check_value(key, value, f'{rel} system', errors)
     # The record holds, for each field, a value from its highest-precedence source that shows it.
     for field, sources in PRECEDENCE.items():
+        if field == 'name':
+            # The current name: the newest one any source shows whole, which can come from a lower-precedence
+            # source when the discoveries page shows only an older name or scrolls the new one.
+            shown = [v for s in sources for v in readings['name'][s]]
+            scrolled = any('name' in e.get('unreadable', []) for n, e in entries.items() if tested.get(n) == 'discoveries')
+            if 'name' in record and record['name'] not in shown:
+                errors.append(f'{rel} system: name {record["name"]!r} is not among the readings {shown}')
+            elif 'name' not in record and shown and not scrolled:
+                errors.append(f'{rel} system: name missing')
+            continue
         top = next((readings[field][s] for s in sources if readings[field][s]), None)
         if top is None:
             if field in record: errors.append(f'{rel} system: {field} has no source screenshot')

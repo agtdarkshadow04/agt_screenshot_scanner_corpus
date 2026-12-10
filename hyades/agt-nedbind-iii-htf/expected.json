@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Nedbind III HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "114DF3545C3E",
+    "coordinates": "043D:0072:0D44:014D",
+    "region": "Bevais",
+    "stellarClass": "F3p",
+    "dominantLifeform": "Gek",
+    "economy": "Advanced Materials",
+    "wealth": "Developing",
+    "sellPercent": 54.4,
+    "buyPercent": -20.5,
+    "conflict": "Relaxed",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662699,
+    "planets": 5,
+    "moons": 1,
+    "planetNames": [
+      "Acro",
+      "Maghull",
+      "Teba 83/P1",
+      "Bishera II",
+      "Holly XVII"
+    ],
+    "moonNames": [
+      "Shuna 21/V1"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-29T00:06"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-29T00:06"
+    },
+    "discoveries-1.jpg": {
+      "name": "Nedbind III",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Acro",
+        "Maghull",
+        "Teba 83/P1",
+        "Bishera II",
+        "Holly XVII"
+      ],
+      "moonNames": [
+        "Shuna 21/V1"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Nedbind III HTF",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Acro",
+        "Maghull",
+        "Teba 83/P1",
+        "Bishera II",
+        "Holly XVII"
+      ],
+      "moonNames": [
+        "Shuna 21/V1"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Nedbind III",
+      "region": "Bevais",
+      "stellarClass": "F3p",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Nedbind III HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F3p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Advanced Materials",
+      "wealth": "Developing",
+      "conflict": "Relaxed",
+      "sellPercent": 54.4,
+      "buyPercent": -20.5,
+      "coreDistanceLy": 662699
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "114DF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:014D"
+    }
+  }
+}

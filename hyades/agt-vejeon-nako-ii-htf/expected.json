@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Vejeon-Nako II HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11FFF3545C3E",
+    "coordinates": "043D:0072:0D44:01FF",
+    "region": "Bevais",
+    "stellarClass": "G9f",
+    "dominantLifeform": "Gek",
+    "economy": "Mercantile",
+    "wealth": "Black Market",
+    "sellPercent": 80.0,
+    "buyPercent": -10.5,
+    "conflict": "Pirate Controlled",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662617,
+    "planets": 5,
+    "moons": 1,
+    "planetNames": [
+      "Suvanipp Tau",
+      "Stminsl IX",
+      "Osweslem Ofun",
+      "Kesg M30",
+      "Grushya Z18"
+    ],
+    "moonNames": [
+      "Heatti K46"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T17:06"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T17:06"
+    },
+    "discoveries-1.jpg": {
+      "name": "Vejeon-Nako II",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Suvanipp Tau",
+        "Stminsl IX",
+        "Osweslem Ofun",
+        "Kesg M30",
+        "Grushya Z18"
+      ],
+      "moonNames": [
+        "Heatti K46"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Vejeon-Nako II HTF",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Suvanipp Tau",
+        "Stminsl IX",
+        "Osweslem Ofun",
+        "Kesg M30",
+        "Grushya Z18"
+      ],
+      "moonNames": [
+        "Heatti K46"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Vejeon-Nako II",
+      "region": "Bevais",
+      "stellarClass": "G9f",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Vejeon-Nako II HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G9f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Mercantile",
+      "wealth": "Black Market",
+      "conflict": "Pirate Controlled",
+      "sellPercent": 80.0,
+      "buyPercent": -10.5,
+      "coreDistanceLy": 662617
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11FFF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01FF"
+    }
+  }
+}

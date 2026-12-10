@@ -66,7 +66,9 @@ record. A screenshot lists only the fields its screen type is a source of (the a
 screenshot shows them. `python3 tools/check_expected.py` checks every file (CI runs it).
 
 - `system`: the record, filled from the system's own screenshots by the plan's precedence. The name is the
-  current one (after any rename).
+  current one (after any rename): the newest name any screenshot shows whole, from the galaxy map when the
+  discoveries page shows only an older name or scrolls the new one. It is left out when no screenshot shows the
+  current name whole.
 - `status` (in `system`): `abandoned` or `uncharted`, left out for a normal system. An Abandoned system's map
   shows the race as "Korvax (Abandoned)" (`dominantLifeform` is the race), an Uncharted system's has no Race or
   Conflict row. Both show the sell and buy percentages but no economy, wealth or conflict, so those are absent.

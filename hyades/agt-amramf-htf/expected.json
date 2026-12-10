@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Amramf HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "118FF3545C3E",
+    "coordinates": "043D:0072:0D44:018F",
+    "region": "Bevais",
+    "status": "uncharted",
+    "stellarClass": "K4pf",
+    "dominantLifeform": "None",
+    "sellPercent": 56.2,
+    "buyPercent": -14.5,
+    "water": false,
+    "dissonant": false,
+    "coreDistanceLy": 662718,
+    "planets": 4,
+    "moons": 2,
+    "planetNames": [
+      "Odderson",
+      "Tifforocyr Nejuku",
+      "Uzenu",
+      "Koto 39/Y6"
+    ],
+    "moonNames": [
+      "Ackley Zushi",
+      "Igangula Gaya"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:59"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:59"
+    },
+    "discoveries-1.jpg": {
+      "name": "Amramf",
+      "planets": 4,
+      "moons": 2,
+      "planetNames": [
+        "Odderson",
+        "Tifforocyr Nejuku",
+        "Uzenu",
+        "Koto 39/Y6"
+      ],
+      "moonNames": [
+        "Ackley Zushi",
+        "Igangula Gaya"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Amramf HTF",
+      "planets": 4,
+      "moons": 2,
+      "planetNames": [
+        "Odderson",
+        "Tifforocyr Nejuku",
+        "Uzenu",
+        "Koto 39/Y6"
+      ],
+      "moonNames": [
+        "Ackley Zushi",
+        "Igangula Gaya"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Amramf",
+      "region": "Bevais",
+      "stellarClass": "K4pf",
+      "dominantLifeform": "None",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-6.jpg": {
+      "selected": "current",
+      "name": "AGT Amramf HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "K4pf",
+      "water": false,
+      "dissonant": false,
+      "sellPercent": 56.2,
+      "buyPercent": -14.5,
+      "coreDistanceLy": 662718
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "118FF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:018F"
+    }
+  }
+}

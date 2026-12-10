@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Olduda-Mozh HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11C1F3545C3E",
+    "coordinates": "043D:0072:0D44:01C1",
+    "region": "Bevais",
+    "stellarClass": "F0",
+    "dominantLifeform": "Korvax",
+    "economy": "High Tech",
+    "wealth": "Booming",
+    "sellPercent": 43.2,
+    "buyPercent": -17.9,
+    "conflict": "Gentle",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662636,
+    "planets": 4,
+    "moons": 1,
+    "planetNames": [
+      "Nope M16",
+      "Eymon Major",
+      "Haxb",
+      "Sinkibin Omega"
+    ],
+    "moonNames": [
+      "Hariscorp"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T22:55"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T22:55"
+    },
+    "discoveries-1.jpg": {
+      "name": "Olduda-Mozh",
+      "planets": 4,
+      "moons": 1,
+      "planetNames": [
+        "Nope M16",
+        "Eymon Major",
+        "Haxb",
+        "Sinkibin Omega"
+      ],
+      "moonNames": [
+        "Hariscorp"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Olduda-Mozh HTF",
+      "planets": 4,
+      "moons": 1,
+      "planetNames": [
+        "Nope M16",
+        "Eymon Major",
+        "Haxb",
+        "Sinkibin Omega"
+      ],
+      "moonNames": [
+        "Hariscorp"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Olduda-Mozh",
+      "region": "Bevais",
+      "stellarClass": "F0",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Olduda-Mozh HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F0",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "High Tech",
+      "wealth": "Booming",
+      "conflict": "Gentle",
+      "sellPercent": 43.2,
+      "buyPercent": -17.9,
+      "coreDistanceLy": 662636
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11C1F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01C1"
+    }
+  }
+}

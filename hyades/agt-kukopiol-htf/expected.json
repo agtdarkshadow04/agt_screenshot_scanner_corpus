@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Kukopiol HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11C8F3545C3E",
+    "coordinates": "043D:0072:0D44:01C8",
+    "region": "Bevais",
+    "stellarClass": "F7f",
+    "dominantLifeform": "Gek",
+    "economy": "High Tech",
+    "wealth": "Balanced",
+    "sellPercent": 71.7,
+    "buyPercent": -27.0,
+    "conflict": "Medium",
+    "water": false,
+    "dissonant": false,
+    "coreDistanceLy": 662619,
+    "planets": 2,
+    "moons": 1,
+    "planetNames": [
+      "Dwickha",
+      "Gohampt Delta"
+    ],
+    "moonNames": [
+      "Ethyon IV"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:37"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:37"
+    },
+    "discoveries-1.jpg": {
+      "name": "Kukopiol",
+      "planets": 2,
+      "moons": 1,
+      "planetNames": [
+        "Dwickha",
+        "Gohampt Delta"
+      ],
+      "moonNames": [
+        "Ethyon IV"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Kukopiol HTF",
+      "planets": 2,
+      "moons": 1,
+      "planetNames": [
+        "Dwickha",
+        "Gohampt Delta"
+      ],
+      "moonNames": [
+        "Ethyon IV"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Kukopiol",
+      "region": "Bevais",
+      "stellarClass": "F7f",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Kukopiol HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F7f",
+      "water": false,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "High Tech",
+      "wealth": "Balanced",
+      "conflict": "Medium",
+      "sellPercent": 71.7,
+      "buyPercent": -27.0,
+      "coreDistanceLy": 662619
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11C8F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01C8"
+    }
+  }
+}

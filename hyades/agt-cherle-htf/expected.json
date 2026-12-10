@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Cherle HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "10AEF3545C3E",
+    "coordinates": "043D:0072:0D44:00AE",
+    "region": "Bevais",
+    "stellarClass": "G0",
+    "dominantLifeform": "Gek",
+    "economy": "Advanced Materials",
+    "wealth": "Satisfactory",
+    "sellPercent": 40.3,
+    "buyPercent": -17.4,
+    "conflict": "Unruly",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662992,
+    "planets": 4,
+    "moons": 0,
+    "planetNames": [
+      "Esak 52/W6",
+      "Runleya Sigma",
+      "Diusipo Idak",
+      "Zinifer Keyoto"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-26T23:28"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-26T23:28"
+    },
+    "discoveries-1.jpg": {
+      "name": "Cherle",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Esak 52/W6",
+        "Runleya Sigma",
+        "Diusipo Idak",
+        "Zinifer Keyoto"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Cherle HTF",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Esak 52/W6",
+        "Runleya Sigma",
+        "Diusipo Idak",
+        "Zinifer Keyoto"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Cherle",
+      "region": "Bevais",
+      "stellarClass": "G0",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Cherle HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G0",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Advanced Materials",
+      "wealth": "Satisfactory",
+      "conflict": "Unruly",
+      "sellPercent": 40.3,
+      "buyPercent": -17.4,
+      "coreDistanceLy": 662992
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "10AEF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:00AE"
+    }
+  }
+}

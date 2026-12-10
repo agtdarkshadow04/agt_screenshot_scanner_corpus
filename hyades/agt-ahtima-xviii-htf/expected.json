@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Ahtima XVIII HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11BAF3545C3E",
+    "coordinates": "043D:0072:0D44:01BA",
+    "region": "Bevais",
+    "stellarClass": "F4pf",
+    "dominantLifeform": "Korvax",
+    "economy": "High Tech",
+    "wealth": "Declining",
+    "sellPercent": 58.4,
+    "buyPercent": -22.5,
+    "conflict": "Lawless",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662618,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Nofleetwo",
+      "Fuchu 68/L2",
+      "Chfortl R10",
+      "Liusanto Minor",
+      "Zeziusik III",
+      "Anettsod"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-26T21:16"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-26T21:16"
+    },
+    "discoveries-1.jpg": {
+      "name": "Ahtima XVIII",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Nofleetwo",
+        "Fuchu 68/L2",
+        "Chfortl R10",
+        "Liusanto Minor",
+        "Zeziusik III",
+        "Anettsod"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Ahtima XVIII HTF",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Nofleetwo",
+        "Fuchu 68/L2",
+        "Chfortl R10",
+        "Liusanto Minor",
+        "Zeziusik III",
+        "Anettsod"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Ahtima XVIII",
+      "region": "Bevais",
+      "stellarClass": "F4pf",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Ahtima XVIII HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F4pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "High Tech",
+      "wealth": "Declining",
+      "conflict": "Lawless",
+      "sellPercent": 58.4,
+      "buyPercent": -22.5,
+      "coreDistanceLy": 662618
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11BAF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01BA"
+    }
+  }
+}

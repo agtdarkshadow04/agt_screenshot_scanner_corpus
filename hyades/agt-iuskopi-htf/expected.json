@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Iuskopi HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1102F3545C3E",
+    "coordinates": "043D:0072:0D44:0102",
+    "region": "Bevais",
+    "stellarClass": "F4pf",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Scientific",
+    "wealth": "Medium Supply",
+    "sellPercent": 56.0,
+    "buyPercent": -17.8,
+    "conflict": "Perilous",
+    "water": false,
+    "dissonant": true,
+    "coreDistanceLy": 662732,
+    "planets": 5,
+    "moons": 0,
+    "planetNames": [
+      "Ziusin Useiy",
+      "Iego K37",
+      "Eesa",
+      "Egypati Mant",
+      "Mephocas"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T18:53"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T18:53"
+    },
+    "discoveries-1.jpg": {
+      "name": "Iuskopi",
+      "planets": 5,
+      "moons": 0,
+      "planetNames": [
+        "Ziusin Useiy",
+        "Iego K37",
+        "Eesa",
+        "Egypati Mant",
+        "Mephocas"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Iuskopi HTF",
+      "planets": 5,
+      "moons": 0,
+      "planetNames": [
+        "Ziusin Useiy",
+        "Iego K37",
+        "Eesa",
+        "Egypati Mant",
+        "Mephocas"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Iuskopi",
+      "region": "Bevais",
+      "stellarClass": "F4pf",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Iuskopi HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F4pf",
+      "water": false,
+      "dissonant": true,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Scientific",
+      "wealth": "Medium Supply",
+      "conflict": "Perilous",
+      "sellPercent": 56.0,
+      "buyPercent": -17.8,
+      "coreDistanceLy": 662732
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1102F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0102"
+    }
+  }
+}

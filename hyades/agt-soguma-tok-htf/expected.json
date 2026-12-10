@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Soguma-Toc HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11C5F3545C3E",
+    "coordinates": "043D:0072:0D44:01C5",
+    "region": "Bevais",
+    "stellarClass": "F7f",
+    "dominantLifeform": "Gek",
+    "economy": "High Tech",
+    "wealth": "Low Supply",
+    "sellPercent": 68.3,
+    "buyPercent": -13.0,
+    "conflict": "Untroubled",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662771,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Ucestl IV",
+      "Oftusa",
+      "Eaum II",
+      "Muptorvi IV",
+      "Paeu",
+      "Gurincub K25"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T04:10"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T04:10"
+    },
+    "discoveries-1.jpg": {
+      "name": "Soguma-Toc",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Eaum II",
+        "Ucestl IV",
+        "Muptorvi IV",
+        "Oftusa",
+        "Paeu",
+        "Gurincub K25"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "Soguma-Toc",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Eaum II",
+        "Ucestl IV",
+        "Muptorvi IV",
+        "Oftusa",
+        "Paeu",
+        "Gurincub K25"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-3.jpg": {
+      "name": "AGT Soguma-Toc HTF",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Ucestl IV",
+        "Oftusa",
+        "Eaum II",
+        "Muptorvi IV",
+        "Paeu",
+        "Gurincub K25"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Soguma-Toc",
+      "region": "Bevais",
+      "stellarClass": "F7f",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Soguma-Toc HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F7f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "High Tech",
+      "wealth": "Low Supply",
+      "conflict": "Untroubled",
+      "sellPercent": 68.3,
+      "buyPercent": -13.0,
+      "coreDistanceLy": 662771
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11C5F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01C5"
+    }
+  }
+}

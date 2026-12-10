@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Lurodod VI HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1155F3545C3E",
+    "coordinates": "043D:0072:0D44:0155",
+    "region": "Bevais",
+    "stellarClass": "G0f",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Power Generation",
+    "wealth": "Sustainable",
+    "sellPercent": 41.2,
+    "buyPercent": -14.4,
+    "conflict": "Boisterous",
+    "water": false,
+    "dissonant": false,
+    "coreDistanceLy": 662670,
+    "planets": 5,
+    "moons": 1,
+    "planetNames": [
+      "Umpurusa Omega",
+      "Patchi XI",
+      "Hudlowe",
+      "Easius Omega",
+      "Tagi"
+    ],
+    "moonNames": [
+      "Nedo XIX"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T22:22"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T22:22"
+    },
+    "discoveries-1.jpg": {
+      "name": "Lurodod VI",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Umpurusa Omega",
+        "Patchi XI",
+        "Hudlowe",
+        "Easius Omega",
+        "Tagi"
+      ],
+      "moonNames": [
+        "Nedo XIX"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Lurodod VI HTF",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Umpurusa Omega",
+        "Patchi XI",
+        "Hudlowe",
+        "Easius Omega",
+        "Tagi"
+      ],
+      "moonNames": [
+        "Nedo XIX"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Lurodod VI",
+      "region": "Bevais",
+      "stellarClass": "G0f",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Lurodod VI HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G0f",
+      "water": false,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Power Generation",
+      "wealth": "Sustainable",
+      "conflict": "Boisterous",
+      "sellPercent": 41.2,
+      "buyPercent": -14.4,
+      "coreDistanceLy": 662670
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1155F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0155"
+    }
+  }
+}

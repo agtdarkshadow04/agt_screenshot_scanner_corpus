@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Yappipo HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1089F3545C3E",
+    "coordinates": "043D:0072:0D44:0089",
+    "region": "Bevais",
+    "status": "uncharted",
+    "stellarClass": "K3p",
+    "dominantLifeform": "None",
+    "sellPercent": 55.9,
+    "buyPercent": -29.4,
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662896,
+    "planets": 5,
+    "moons": 1,
+    "planetNames": [
+      "Popenri P4",
+      "Erfolk",
+      "Epen",
+      "Sperga J41",
+      "Lothu Omega"
+    ],
+    "moonNames": [
+      "Odushyas Prime"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-26T21:46"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-26T21:46"
+    },
+    "discoveries-1.jpg": {
+      "name": "Yappipo",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Popenri P4",
+        "Erfolk",
+        "Epen",
+        "Sperga J41",
+        "Lothu Omega"
+      ],
+      "moonNames": [
+        "Odushyas Prime"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Yappipo HTF",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Popenri P4",
+        "Erfolk",
+        "Epen",
+        "Sperga J41",
+        "Lothu Omega"
+      ],
+      "moonNames": [
+        "Odushyas Prime"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Yappipo",
+      "region": "Bevais",
+      "stellarClass": "K3p",
+      "dominantLifeform": "None",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Yappipo HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "K3p",
+      "water": true,
+      "dissonant": false,
+      "sellPercent": 55.9,
+      "buyPercent": -29.4,
+      "coreDistanceLy": 662896
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1089F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0089"
+    }
+  }
+}

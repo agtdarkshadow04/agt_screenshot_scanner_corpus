@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Onomgor-Gahong XV HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11EFF3545C3E",
+    "coordinates": "043D:0072:0D44:01EF",
+    "region": "Bevais",
+    "stellarClass": "F5",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Mining",
+    "wealth": "Affluent",
+    "sellPercent": 61.6,
+    "buyPercent": -22.0,
+    "conflict": "Lawless",
+    "water": false,
+    "dissonant": true,
+    "coreDistanceLy": 662600,
+    "planets": 2,
+    "moons": 0,
+    "planetNames": [
+      "Kayot 51/F8",
+      "Haage"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-26T21:20"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-26T21:20"
+    },
+    "discoveries-1.jpg": {
+      "name": "Onomgor-Gahong XV",
+      "planets": 2,
+      "moons": 0,
+      "planetNames": [
+        "Kayot 51/F8",
+        "Haage"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "planets": 2,
+      "moons": 0,
+      "planetNames": [
+        "Kayot 51/F8",
+        "Haage"
+      ],
+      "moonNames": [],
+      "unreadable": [
+        "name"
+      ],
+      "note": "The header and the highlighted list row both scroll the long name; neither shows it whole"
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Onomgor-Gahong XV",
+      "region": "Bevais",
+      "stellarClass": "F5",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Onomgor-Gahong XV HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F5",
+      "water": false,
+      "dissonant": true,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Mining",
+      "wealth": "Affluent",
+      "conflict": "Lawless",
+      "sellPercent": 61.6,
+      "buyPercent": -22.0,
+      "coreDistanceLy": 662600
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11EFF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01EF"
+    }
+  }
+}

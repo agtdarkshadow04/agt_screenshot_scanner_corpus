@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Lelinnvo V HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11DDF3545C3E",
+    "coordinates": "043D:0072:0D44:01DD",
+    "region": "Bevais",
+    "stellarClass": "G6pf",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Advanced Materials",
+    "wealth": "Developing",
+    "sellPercent": 66.4,
+    "buyPercent": -22.1,
+    "conflict": "Unstable",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662623,
+    "planets": 3,
+    "moons": 0,
+    "planetNames": [
+      "Lesinette XI",
+      "Yabri Minor",
+      "Stleigha Omega"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-26T21:24"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-26T21:24"
+    },
+    "discoveries-1.jpg": {
+      "name": "Lelinnvo V",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Lesinette XI",
+        "Yabri Minor",
+        "Stleigha Omega"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Lelinnvo V HTF",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Lesinette XI",
+        "Yabri Minor",
+        "Stleigha Omega"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Lelinnvo V",
+      "region": "Bevais",
+      "stellarClass": "G6pf",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Lelinnvo V HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G6pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Advanced Materials",
+      "wealth": "Developing",
+      "conflict": "Unstable",
+      "sellPercent": 66.4,
+      "buyPercent": -22.1,
+      "coreDistanceLy": 662623
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11DDF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01DD"
+    }
+  }
+}

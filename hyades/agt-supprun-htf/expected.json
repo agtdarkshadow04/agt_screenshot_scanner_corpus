@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Supprun HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11DAF3545C3E",
+    "coordinates": "043D:0072:0D44:01DA",
+    "region": "Bevais",
+    "stellarClass": "E4pf",
+    "dominantLifeform": "Gek",
+    "economy": "Mining",
+    "wealth": "Affluent",
+    "sellPercent": 69.5,
+    "buyPercent": -20.5,
+    "conflict": "Relaxed",
+    "water": false,
+    "dissonant": false,
+    "coreDistanceLy": 662622,
+    "planets": 3,
+    "moons": 0,
+    "planetNames": [
+      "Eunisera Gamma",
+      "Hepsheps J31",
+      "New Mofonto"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:39"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:39"
+    },
+    "discoveries-1.jpg": {
+      "name": "Supprun",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Eunisera Gamma",
+        "Hepsheps J31",
+        "New Mofonto"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Supprun HTF",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Eunisera Gamma",
+        "Hepsheps J31",
+        "New Mofonto"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Supprun",
+      "region": "Bevais",
+      "stellarClass": "E4pf",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Supprun HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "E4pf",
+      "water": false,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Mining",
+      "wealth": "Affluent",
+      "conflict": "Relaxed",
+      "sellPercent": 69.5,
+      "buyPercent": -20.5,
+      "coreDistanceLy": 662622
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11DAF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01DA"
+    }
+  }
+}

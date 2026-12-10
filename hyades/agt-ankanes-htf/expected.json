@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Ankanes HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "102FF3545C3E",
+    "coordinates": "043D:0072:0D44:002F",
+    "region": "Bevais",
+    "stellarClass": "G3f",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Power Generation",
+    "wealth": "Adequate",
+    "sellPercent": 52.7,
+    "buyPercent": -12.2,
+    "conflict": "Testy",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662755,
+    "planets": 3,
+    "moons": 2,
+    "planetNames": [
+      "Zahens Beta",
+      "Lecuseters Oishi",
+      "Aius"
+    ],
+    "moonNames": [
+      "Zezavius",
+      "Igenem Z33"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-26T21:03"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-26T21:03"
+    },
+    "discoveries-1.jpg": {
+      "name": "Ankanes",
+      "planets": 3,
+      "moons": 2,
+      "planetNames": [
+        "Zahens Beta",
+        "Lecuseters Oishi",
+        "Aius"
+      ],
+      "moonNames": [
+        "Zezavius",
+        "Igenem Z33"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Ankanes HTF",
+      "planets": 3,
+      "moons": 2,
+      "planetNames": [
+        "Zahens Beta",
+        "Lecuseters Oishi",
+        "Aius"
+      ],
+      "moonNames": [
+        "Zezavius",
+        "Igenem Z33"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Ankanes",
+      "region": "Bevais",
+      "stellarClass": "G3f",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Ankanes HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G3f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Power Generation",
+      "wealth": "Adequate",
+      "conflict": "Testy",
+      "sellPercent": 52.7,
+      "buyPercent": -12.2,
+      "coreDistanceLy": 662755
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "102FF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:002F"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Geyrafhe VII HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11C4F3545C3E",
+    "coordinates": "043D:0072:0D44:01C4",
+    "region": "Bevais",
+    "stellarClass": "G2p",
+    "dominantLifeform": "Gek",
+    "economy": "Advanced Materials",
+    "wealth": "Struggling",
+    "sellPercent": 49.7,
+    "buyPercent": -27.6,
+    "conflict": "High",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662639,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Mona Beta",
+      "Rione",
+      "Ecapensb Akus",
+      "Atag 42/E3",
+      "Lodburg Gamma",
+      "Iasurbri IX"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T23:00"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T23:00"
+    },
+    "discoveries-1.jpg": {
+      "name": "Geyrafhe VII",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Mona Beta",
+        "Rione",
+        "Ecapensb Akus",
+        "Atag 42/E3",
+        "Lodburg Gamma",
+        "Iasurbri IX"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Geyrafhe VII HTF",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Mona Beta",
+        "Rione",
+        "Ecapensb Akus",
+        "Atag 42/E3",
+        "Lodburg Gamma",
+        "Iasurbri IX"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Geyrafhe VII",
+      "region": "Bevais",
+      "stellarClass": "G2p",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Geyrafhe VII HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G2p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Advanced Materials",
+      "wealth": "Struggling",
+      "conflict": "High",
+      "sellPercent": 49.7,
+      "buyPercent": -27.6,
+      "coreDistanceLy": 662639
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11C4F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01C4"
+    }
+  }
+}

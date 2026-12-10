@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Nensep-Syott HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11D4F3545C3E",
+    "coordinates": "043D:0072:0D44:01D4",
+    "region": "Bevais",
+    "stellarClass": "F3f",
+    "dominantLifeform": "Korvax",
+    "economy": "High Tech",
+    "wealth": "Unpromising",
+    "sellPercent": 55.5,
+    "buyPercent": -24.4,
+    "conflict": "At War",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662805,
+    "planets": 3,
+    "moons": 0,
+    "planetNames": [
+      "Elscot Prime",
+      "Igtowes Beta",
+      "Zonas IV"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-26T19:36"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-26T19:36"
+    },
+    "discoveries-1.jpg": {
+      "name": "Nensep-Syott",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Elscot Prime",
+        "Igtowes Beta",
+        "Zonas IV"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Nensep-Syott HTF",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Elscot Prime",
+        "Igtowes Beta",
+        "Zonas IV"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Nensep-Syott",
+      "region": "Bevais",
+      "stellarClass": "F3f",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Nensep-Syott HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F3f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "High Tech",
+      "wealth": "Unpromising",
+      "conflict": "At War",
+      "sellPercent": 55.5,
+      "buyPercent": -24.4,
+      "coreDistanceLy": 662805
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11D4F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01D4"
+    }
+  }
+}

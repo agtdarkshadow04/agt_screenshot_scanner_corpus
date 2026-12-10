@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Ragkvisni HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "110AF3545C3E",
+    "coordinates": "043D:0072:0D44:010A",
+    "region": "Bevais",
+    "stellarClass": "F3f",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Mercantile",
+    "wealth": "Comfortable",
+    "sellPercent": 53.9,
+    "buyPercent": -29.7,
+    "conflict": "Intermittent",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662723,
+    "planets": 4,
+    "moons": 2,
+    "planetNames": [
+      "Tayrrowne",
+      "New Menis",
+      "Faus E7",
+      "Adumer"
+    ],
+    "moonNames": [
+      "Miura 60/U7",
+      "Avresb"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-29T00:09"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-29T00:09"
+    },
+    "discoveries-1.jpg": {
+      "name": "Ragkvisni",
+      "planets": 4,
+      "moons": 2,
+      "planetNames": [
+        "Tayrrowne",
+        "New Menis",
+        "Faus E7",
+        "Adumer"
+      ],
+      "moonNames": [
+        "Miura 60/U7",
+        "Avresb"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Ragkvisni HTF",
+      "planets": 4,
+      "moons": 2,
+      "planetNames": [
+        "Tayrrowne",
+        "New Menis",
+        "Faus E7",
+        "Adumer"
+      ],
+      "moonNames": [
+        "Miura 60/U7",
+        "Avresb"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Ragkvisni",
+      "region": "Bevais",
+      "stellarClass": "F3f",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Ragkvisni HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F3f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Mercantile",
+      "wealth": "Comfortable",
+      "conflict": "Intermittent",
+      "sellPercent": 53.9,
+      "buyPercent": -29.7,
+      "coreDistanceLy": 662723
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "110AF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:010A"
+    }
+  }
+}

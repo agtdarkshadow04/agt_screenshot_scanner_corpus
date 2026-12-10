@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Sugaare-Helek HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1029F3545C3E",
+    "coordinates": "043D:0072:0D44:0029",
+    "region": "Bevais",
+    "stellarClass": "F7f",
+    "dominantLifeform": "Korvax",
+    "economy": "Power Generation",
+    "wealth": "Failing",
+    "sellPercent": 68.6,
+    "buyPercent": -17.9,
+    "conflict": "Fractious",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662972,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Cikburfre",
+      "Lales VII",
+      "Etebosti XVIII",
+      "Iala N7",
+      "Eboro Major",
+      "Arvandice Sakuc"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-26T22:21"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-26T22:21"
+    },
+    "discoveries-1.jpg": {
+      "name": "Sugaare-Helek",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Cikburfre",
+        "Lales VII",
+        "Etebosti XVIII",
+        "Iala N7",
+        "Eboro Major",
+        "Arvandice Sakuc"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Sugaare-Helek HTF",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Cikburfre",
+        "Lales VII",
+        "Etebosti XVIII",
+        "Iala N7",
+        "Eboro Major",
+        "Arvandice Sakuc"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Sugaare-Helek",
+      "region": "Bevais",
+      "stellarClass": "F7f",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Sugaare-Helek HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F7f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Power Generation",
+      "wealth": "Failing",
+      "conflict": "Fractious",
+      "sellPercent": 68.6,
+      "buyPercent": -17.9,
+      "coreDistanceLy": 662972
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1029F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0029"
+    }
+  }
+}

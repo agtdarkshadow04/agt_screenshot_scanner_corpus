@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Namoin HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1106F3545C3E",
+    "coordinates": "043D:0072:0D44:0106",
+    "region": "Bevais",
+    "stellarClass": "O9f",
+    "dominantLifeform": "Korvax",
+    "economy": "Scientific",
+    "wealth": "Adequate",
+    "sellPercent": 78.7,
+    "buyPercent": -12.1,
+    "conflict": "Formidable",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662688,
+    "planets": 4,
+    "moons": 0,
+    "planetNames": [
+      "Okambro",
+      "New Ockhill",
+      "Oeotisl VIII",
+      "Wajim 13/R8"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:23"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:23"
+    },
+    "discoveries-1.jpg": {
+      "name": "Namoin",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Okambro",
+        "New Ockhill",
+        "Oeotisl VIII",
+        "Wajim 13/R8"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Namoin HTF",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Okambro",
+        "New Ockhill",
+        "Oeotisl VIII",
+        "Wajim 13/R8"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Namoin",
+      "region": "Bevais",
+      "stellarClass": "O9f",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Namoin HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "O9f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Scientific",
+      "wealth": "Adequate",
+      "conflict": "Formidable",
+      "sellPercent": 78.7,
+      "buyPercent": -12.1,
+      "coreDistanceLy": 662688
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1106F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0106"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Fugtni-Cuoma HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1136F3545C3E",
+    "coordinates": "043D:0072:0D44:0136",
+    "region": "Bevais",
+    "stellarClass": "G0pf",
+    "dominantLifeform": "Korvax",
+    "economy": "Manufacturing",
+    "wealth": "Unsuccessful",
+    "sellPercent": 40.3,
+    "buyPercent": -11.6,
+    "conflict": "Testy",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662709,
+    "planets": 5,
+    "moons": 0,
+    "planetNames": [
+      "Lius Major",
+      "Adustin Ameo",
+      "Kafielde",
+      "Algie",
+      "Ougentf Minor"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:19"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:19"
+    },
+    "discoveries-1.jpg": {
+      "name": "Fugtni-Cuoma",
+      "planets": 5,
+      "moons": 0,
+      "planetNames": [
+        "Lius Major",
+        "Adustin Ameo",
+        "Kafielde",
+        "Algie",
+        "Ougentf Minor"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Fugtni-Cuoma HTF",
+      "planets": 5,
+      "moons": 0,
+      "planetNames": [
+        "Lius Major",
+        "Adustin Ameo",
+        "Kafielde",
+        "Algie",
+        "Ougentf Minor"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Fugtni-Cuoma",
+      "region": "Bevais",
+      "stellarClass": "G0pf",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Fugtni-Cuoma HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G0pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Manufacturing",
+      "wealth": "Unsuccessful",
+      "conflict": "Testy",
+      "sellPercent": 40.3,
+      "buyPercent": -11.6,
+      "coreDistanceLy": 662709
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1136F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0136"
+    }
+  }
+}
