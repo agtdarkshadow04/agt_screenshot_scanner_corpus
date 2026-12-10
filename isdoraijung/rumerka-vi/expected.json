@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Rumerka VI ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:01FB",
+    "region": "Umuiri Cloud",
+    "stellarClass": "F3",
+    "dominantLifeform": "Korvax",
+    "economy": "Mercantile",
+    "wealth": "Struggling",
+    "sellPercent": 53.2,
+    "buyPercent": -30.0,
+    "conflict": "High",
+    "water": true,
+    "dissonant": false,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-08-22T12:23"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-08-22T12:23"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Rumerka VI ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "F3",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Mercantile",
+      "wealth": "Struggling",
+      "conflict": "High",
+      "sellPercent": 53.2,
+      "buyPercent": -30.0,
+      "unreadable": [
+        "coreDistanceLy"
+      ],
+      "note": "Neighbouring systems' labels cover the core distance"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01FB"
+    }
+  }
+}

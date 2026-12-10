@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Duplanesj ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:019B",
+    "region": "Umuiri Cloud",
+    "stellarClass": "F8pf",
+    "dominantLifeform": "Korvax",
+    "economy": "Power Generation",
+    "wealth": "Satisfactory",
+    "sellPercent": 73.5,
+    "buyPercent": -17.2,
+    "conflict": "Stable",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662625,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-12-06T13:15"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-12-06T13:15"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Duplanesj ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "F8pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Power Generation",
+      "wealth": "Satisfactory",
+      "conflict": "Stable",
+      "sellPercent": 73.5,
+      "buyPercent": -17.2,
+      "coreDistanceLy": 662625
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:019B"
+    }
+  }
+}

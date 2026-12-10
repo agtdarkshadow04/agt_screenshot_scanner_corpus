@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Ruosfe-Ussa XIV ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:03E9",
+    "region": "Umuiri Cloud",
+    "stellarClass": "X5p",
+    "dominantLifeform": "Korvax",
+    "economy": "High Tech",
+    "wealth": "Promising",
+    "sellPercent": 61.3,
+    "buyPercent": -23.1,
+    "conflict": "Tranquil",
+    "water": false,
+    "dissonant": true,
+    "coreDistanceLy": 662956,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-07-08T01:54"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-07-08T01:54"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Ruosfe-Ussa XIV ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "X5p",
+      "water": false,
+      "dissonant": true,
+      "dominantLifeform": "Korvax",
+      "economy": "High Tech",
+      "wealth": "Promising",
+      "conflict": "Tranquil",
+      "sellPercent": 61.3,
+      "buyPercent": -23.1,
+      "coreDistanceLy": 662956
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:03E9"
+    }
+  }
+}

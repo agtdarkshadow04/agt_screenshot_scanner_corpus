@@ -32,7 +32,8 @@
       "width": 1920,
       "height": 1080,
       "hudScale": "default",
-      "gameVersion": "Varied; the HUD and its values are the same across the versions used"
+      "gameVersion": "Varied; the HUD and its values are the same across the versions used",
+      "dateFormat": "M/D/YYYY"
     },
     "pc-1920x1200": {
       "platform": "pc",

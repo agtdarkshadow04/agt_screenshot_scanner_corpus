@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Yeklusa-Gobor XVI ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:01A5",
+    "region": "Umuiri Cloud",
+    "stellarClass": "F9",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Manufacturing",
+    "wealth": "Medium Supply",
+    "sellPercent": 79.0,
+    "buyPercent": -18.9,
+    "conflict": "Gentle",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662705,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-08-15T01:13"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-08-15T01:13"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Yeklusa-Gobor XVI ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "F9",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Manufacturing",
+      "wealth": "Medium Supply",
+      "conflict": "Gentle",
+      "sellPercent": 79.0,
+      "buyPercent": -18.9,
+      "coreDistanceLy": 662705
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01A5"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Krifik VIII ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:01DD",
+    "region": "Umuiri Cloud",
+    "stellarClass": "G1",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Manufacturing",
+    "wealth": "Satisfactory",
+    "sellPercent": 48.0,
+    "buyPercent": -17.3,
+    "conflict": "Alarming",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662673,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-07-21T23:52"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-07-21T23:52"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Krifik VIII ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "G1",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Manufacturing",
+      "wealth": "Satisfactory",
+      "conflict": "Alarming",
+      "sellPercent": 48.0,
+      "buyPercent": -17.3,
+      "coreDistanceLy": 662673
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01DD"
+    }
+  }
+}

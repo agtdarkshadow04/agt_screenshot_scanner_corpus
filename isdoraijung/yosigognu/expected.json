@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Yosigognu ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:0073",
+    "region": "Umuiri Cloud",
+    "stellarClass": "G1p",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Manufacturing",
+    "wealth": "Comfortable",
+    "sellPercent": 44.2,
+    "buyPercent": -27.7,
+    "conflict": "High",
+    "water": false,
+    "dissonant": true,
+    "coreDistanceLy": 662770,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-08-28T02:02"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-08-28T02:02"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Yosigognu ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "G1p",
+      "water": false,
+      "dissonant": true,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Manufacturing",
+      "wealth": "Comfortable",
+      "conflict": "High",
+      "sellPercent": 44.2,
+      "buyPercent": -27.7,
+      "coreDistanceLy": 662770
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0073"
+    }
+  }
+}

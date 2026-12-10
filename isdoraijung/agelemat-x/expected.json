@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Agelemat X ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:01F6",
+    "region": "Umuiri Cloud",
+    "stellarClass": "F5",
+    "dominantLifeform": "Gek",
+    "economy": "High Tech",
+    "wealth": "Developing",
+    "sellPercent": 63.6,
+    "buyPercent": -21.0,
+    "conflict": "Unstable",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662738,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-08-22T11:47"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-08-22T11:47"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Agelemat X ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "F5",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "High Tech",
+      "wealth": "Developing",
+      "conflict": "Unstable",
+      "sellPercent": 63.6,
+      "buyPercent": -21.0,
+      "coreDistanceLy": 662738
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01F6"
+    }
+  }
+}

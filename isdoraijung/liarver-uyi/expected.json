@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Liarver-Uyi ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:0127",
+    "region": "Umuiri Cloud",
+    "stellarClass": "G5p",
+    "dominantLifeform": "Korvax",
+    "economy": "Manufacturing",
+    "wealth": "Declining",
+    "sellPercent": 60.8,
+    "buyPercent": -21.0,
+    "conflict": "Relaxed",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662671,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-12-04T13:02"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-12-04T13:02"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Liarver-Uyi ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "G5p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Manufacturing",
+      "wealth": "Declining",
+      "conflict": "Relaxed",
+      "sellPercent": 60.8,
+      "buyPercent": -21.0,
+      "coreDistanceLy": 662671
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0127"
+    }
+  }
+}

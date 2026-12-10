@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Ciktossi ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:01F8",
+    "region": "Umuiri Cloud",
+    "status": "abandoned",
+    "stellarClass": "B4f",
+    "dominantLifeform": "Korvax",
+    "sellPercent": 56.0,
+    "buyPercent": -16.6,
+    "water": false,
+    "dissonant": false,
+    "coreDistanceLy": 662735,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-08-22T01:54"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-08-22T01:54"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Ciktossi ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "B4f",
+      "water": false,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "sellPercent": 56.0,
+      "buyPercent": -16.6,
+      "coreDistanceLy": 662735
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01F8"
+    }
+  }
+}

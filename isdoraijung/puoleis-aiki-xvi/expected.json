@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Puoleis-Aiki XVI ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:0171",
+    "region": "Umuiri Cloud",
+    "stellarClass": "F9pf",
+    "dominantLifeform": "Korvax",
+    "economy": "Power Generation",
+    "wealth": "Medium Supply",
+    "sellPercent": 77.3,
+    "buyPercent": -19.0,
+    "conflict": "Fractious",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662665,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-12-04T15:37"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-12-04T15:37"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Puoleis-Aiki XVI ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "F9pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Power Generation",
+      "wealth": "Medium Supply",
+      "conflict": "Fractious",
+      "sellPercent": 77.3,
+      "buyPercent": -19.0,
+      "coreDistanceLy": 662665
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0171"
+    }
+  }
+}

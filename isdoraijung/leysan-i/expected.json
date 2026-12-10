@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Leysan I ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:01E0",
+    "region": "Umuiri Cloud",
+    "status": "uncharted",
+    "sellPercent": 67.9,
+    "buyPercent": -11.7,
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662767,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-08-21T12:15"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-08-21T12:15"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Leysan I ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "water": true,
+      "dissonant": false,
+      "sellPercent": 67.9,
+      "buyPercent": -11.7,
+      "coreDistanceLy": 662767,
+      "unreadable": [
+        "stellarClass"
+      ],
+      "note": "A neighbouring system's label covers the stellar class"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01E0"
+    }
+  }
+}

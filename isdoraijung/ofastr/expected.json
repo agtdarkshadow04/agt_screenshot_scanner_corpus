@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Ofastr ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:01EF",
+    "region": "Umuiri Cloud",
+    "stellarClass": "F2",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Manufacturing",
+    "wealth": "Balanced",
+    "sellPercent": 48.1,
+    "buyPercent": -25.3,
+    "conflict": "Medium",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662665,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-07-22T00:23"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-07-22T00:23"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Ofastr ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "F2",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Manufacturing",
+      "wealth": "Balanced",
+      "conflict": "Medium",
+      "sellPercent": 48.1,
+      "buyPercent": -25.3,
+      "coreDistanceLy": 662665
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01EF"
+    }
+  }
+}

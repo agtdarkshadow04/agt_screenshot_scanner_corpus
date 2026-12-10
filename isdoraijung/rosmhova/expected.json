@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Rosmhova ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:0042",
+    "region": "Umuiri Cloud",
+    "stellarClass": "F0f",
+    "dominantLifeform": "Gek",
+    "economy": "Mining",
+    "wealth": "Medium Supply",
+    "sellPercent": 40.7,
+    "buyPercent": -19.4,
+    "conflict": "Perilous",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662761,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-08-28T01:33"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-08-28T01:33"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Rosmhova ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "F0f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Mining",
+      "wealth": "Medium Supply",
+      "conflict": "Perilous",
+      "sellPercent": 40.7,
+      "buyPercent": -19.4,
+      "coreDistanceLy": 662761
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0042"
+    }
+  }
+}

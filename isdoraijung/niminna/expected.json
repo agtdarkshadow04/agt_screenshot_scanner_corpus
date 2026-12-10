@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Niminna ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:005E",
+    "region": "Umuiri Cloud",
+    "stellarClass": "F4pf",
+    "dominantLifeform": "Gek",
+    "economy": "Scientific",
+    "wealth": "Developing",
+    "sellPercent": 59.0,
+    "buyPercent": -22.0,
+    "conflict": "Lawless",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662752,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-08-23T16:25"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-08-23T16:25"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Niminna ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "F4pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Scientific",
+      "wealth": "Developing",
+      "conflict": "Lawless",
+      "sellPercent": 59.0,
+      "buyPercent": -22.0,
+      "coreDistanceLy": 662752
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:005E"
+    }
+  }
+}

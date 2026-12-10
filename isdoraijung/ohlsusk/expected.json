@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Ohlsusk",
+    "galaxy": "Odyalutai",
+    "coordinates": "043D:0072:0D44:0021",
+    "region": "Goqingu Band",
+    "stellarClass": "F4",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Power Generation",
+    "wealth": "Comfortable",
+    "sellPercent": 57.3,
+    "buyPercent": -28.3,
+    "conflict": "Intermittent",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662857,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-07-14T18:33"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-07-14T18:33"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Ohlsusk",
+      "galaxy": "Odyalutai",
+      "region": "Goqingu Band",
+      "stellarClass": "F4",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Power Generation",
+      "wealth": "Comfortable",
+      "conflict": "Intermittent",
+      "sellPercent": 57.3,
+      "buyPercent": -28.3,
+      "coreDistanceLy": 662857
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0021"
+    }
+  }
+}

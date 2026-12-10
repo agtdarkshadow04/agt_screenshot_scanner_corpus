@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Gissokjah ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:015C",
+    "region": "Umuiri Cloud",
+    "stellarClass": "G3f",
+    "dominantLifeform": "Korvax",
+    "economy": "Advanced Materials",
+    "wealth": "Comfortable",
+    "sellPercent": 52.0,
+    "buyPercent": -28.1,
+    "conflict": "Intermittent",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662905,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-07-05T02:35"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-07-05T02:35"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Gissokjah ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "G3f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Advanced Materials",
+      "wealth": "Comfortable",
+      "conflict": "Intermittent",
+      "sellPercent": 52.0,
+      "buyPercent": -28.1,
+      "coreDistanceLy": 662905
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:015C"
+    }
+  }
+}
