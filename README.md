@@ -25,7 +25,7 @@ they are not removed.
 corpus.json
 ```
 
-- `<galaxy>`: `hyades`, `eissentam`, `isdoraijung`.
+- `<galaxy>`: `hyades`, `eissentam`, `isdoraijung`, `odyalutai`.
 - `<system-id>`: the system's name as the contributor's file named it, in lower case with hyphens. It is an
   identifier only: the name the game shows goes in the system's `expected.json`.
 - `<screen-type>`: one of the types below. `<n>` counts the screenshots of that type in the system, from 1, in
@@ -48,7 +48,7 @@ One entry per screenshot: `path`, `originalName` (the contributor's file name), 
 `screenType`, `contributor`, `setup`, `width`, `height`, `crop` (a part of a screen, not a whole capture) and `use`:
 `test` and `train`; `train` only for crops, which the recognizer learns from but the reading pipeline is not tested
 on; empty for screen types the scanner does not read. `setups` holds each setup (platform, resolution, HUD scale,
-game version, and the visor's `dateFormat` once known, such as `M/D/YYYY`) and `contributors` when and how each contributor gave permission.
+game version, and the visor's `dateFormat` once known, such as `M/D/YYYY`) and `contributors` the galaxies each contributor's screenshots come from and when and how they gave permission.
 
 | Setup | Contributor | Screenshots |
 | --- | --- | ---: |

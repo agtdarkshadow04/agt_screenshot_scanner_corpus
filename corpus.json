@@ -3,17 +3,24 @@
   "version": 1,
   "contributors": {
     "agtdarkshadow04": {
-      "galaxy": "hyades",
+      "galaxies": [
+        "hyades"
+      ],
       "permission": "maintainer (own screenshots), CC0 1.0",
       "permissionDate": "2026-12-09"
     },
     "animalcracker": {
-      "galaxy": "eissentam",
+      "galaxies": [
+        "eissentam"
+      ],
       "permission": "publication under CC0 1.0, given to the maintainer; message on file",
       "permissionDate": "2026-12-09"
     },
     "fulgre": {
-      "galaxy": "isdoraijung",
+      "galaxies": [
+        "isdoraijung",
+        "odyalutai"
+      ],
       "permission": "publication under CC0 1.0, given to the maintainer; message on file",
       "permissionDate": "2026-12-09"
     }
@@ -17540,9 +17547,9 @@
       "use": []
     },
     {
-      "path": "isdoraijung/ohlsusk/analysis-visor-1.jpg",
+      "path": "odyalutai/ohlsusk/analysis-visor-1.jpg",
       "originalName": "Ohlsusk_04.jpeg",
-      "galaxy": "isdoraijung",
+      "galaxy": "odyalutai",
       "system": "ohlsusk",
       "screenType": "analysis-visor",
       "contributor": "fulgre",
@@ -17556,9 +17563,9 @@
       ]
     },
     {
-      "path": "isdoraijung/ohlsusk/discoveries-1.jpg",
+      "path": "odyalutai/ohlsusk/discoveries-1.jpg",
       "originalName": "Ohlsusk_01.jpeg",
-      "galaxy": "isdoraijung",
+      "galaxy": "odyalutai",
       "system": "ohlsusk",
       "screenType": "discoveries",
       "contributor": "fulgre",
@@ -17571,9 +17578,9 @@
       ]
     },
     {
-      "path": "isdoraijung/ohlsusk/galaxy-map-1.jpg",
+      "path": "odyalutai/ohlsusk/galaxy-map-1.jpg",
       "originalName": "Ohlsusk_03.jpeg",
-      "galaxy": "isdoraijung",
+      "galaxy": "odyalutai",
       "system": "ohlsusk",
       "screenType": "galaxy-map",
       "contributor": "fulgre",
@@ -17587,9 +17594,9 @@
       ]
     },
     {
-      "path": "isdoraijung/ohlsusk/signal-booster-1.jpg",
+      "path": "odyalutai/ohlsusk/signal-booster-1.jpg",
       "originalName": "Ohlsusk_02.jpeg",
-      "galaxy": "isdoraijung",
+      "galaxy": "odyalutai",
       "system": "ohlsusk",
       "screenType": "signal-booster",
       "contributor": "fulgre",
@@ -17603,9 +17610,9 @@
       ]
     },
     {
-      "path": "isdoraijung/ohlsusk/trade-terminal-1.jpg",
+      "path": "odyalutai/ohlsusk/trade-terminal-1.jpg",
       "originalName": "Ohlsusk_05.jpeg",
-      "galaxy": "isdoraijung",
+      "galaxy": "odyalutai",
       "system": "ohlsusk",
       "screenType": "trade-terminal",
       "contributor": "fulgre",
