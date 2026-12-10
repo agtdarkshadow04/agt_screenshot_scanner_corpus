@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Vinymitas ETF",
+    "galaxy": "Eissentam",
+    "portalAddress": "1192F3009FFE",
+    "coordinates": "07FD:0072:0808:0192",
+    "region": "Nehsie",
+    "status": "uncharted",
+    "stellarClass": "B5p",
+    "sellPercent": 62.0,
+    "buyPercent": -12.9,
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 6533,
+    "planets": 4,
+    "moons": 0,
+    "planetNames": [
+      "Needhama Gamma",
+      "Balling III",
+      "Tebost XI",
+      "Ikkol 77/S1"
+    ],
+    "moonNames": [],
+    "discoverer": "AnimalCrackr#374",
+    "discoveredAt": "2026-08-10T16:25"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "AnimalCrackr#374",
+      "discoveredAt": "2026-08-10T16:25"
+    },
+    "discoveries-1.png": {
+      "name": "AGT Vinymitas ETF",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Needhama Gamma",
+        "Balling III",
+        "Tebost XI",
+        "Ikkol 77/S1"
+      ],
+      "moonNames": []
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "Vinymitas",
+      "galaxy": "Eissentam",
+      "region": "Nehsie",
+      "stellarClass": "B5p",
+      "water": true,
+      "dissonant": false,
+      "sellPercent": 62.0,
+      "buyPercent": -12.9,
+      "coreDistanceLy": 6533,
+      "note": "Taken before the rename reached the galaxy map"
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "1192F3009FFE",
+      "galaxy": "Eissentam"
+    }
+  }
+}

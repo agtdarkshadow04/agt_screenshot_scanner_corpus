@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Etsfilm-Lali HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "112CF3545C3E",
+    "coordinates": "043D:0072:0D44:012C",
+    "region": "Bevais",
+    "stellarClass": "F4",
+    "dominantLifeform": "Korvax",
+    "economy": "Mercantile",
+    "wealth": "Balanced",
+    "sellPercent": 57.5,
+    "buyPercent": -26.2,
+    "conflict": "Dangerous",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662667,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Muphinglina Maiba",
+      "Idgnor",
+      "New Nacletusa",
+      "Needhamali Wades",
+      "Suya 41/X8",
+      "New Haythi"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:13"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:13"
+    },
+    "discoveries-1.jpg": {
+      "name": "Etsfilm-Lali",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Muphinglina Maiba",
+        "Idgnor",
+        "New Nacletusa",
+        "Needhamali Wades",
+        "Suya 41/X8",
+        "New Haythi"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Etsfilm-Lali HTF",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Muphinglina Maiba",
+        "Idgnor",
+        "New Nacletusa",
+        "Needhamali Wades",
+        "Suya 41/X8",
+        "New Haythi"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Etsfilm-Lali",
+      "region": "Bevais",
+      "stellarClass": "F4",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Etsfilm-Lali HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F4",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Mercantile",
+      "wealth": "Balanced",
+      "conflict": "Dangerous",
+      "sellPercent": 57.5,
+      "buyPercent": -26.2,
+      "coreDistanceLy": 662667
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "112CF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:012C"
+    }
+  }
+}

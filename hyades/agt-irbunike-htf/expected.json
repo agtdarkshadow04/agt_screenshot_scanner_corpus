@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Irbunike HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "2086F3545C3E",
+    "coordinates": "043D:0072:0D44:0086",
+    "region": "Bevais",
+    "stellarClass": "G8p",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Mercantile",
+    "wealth": "Balanced",
+    "sellPercent": 72.8,
+    "buyPercent": -27.1,
+    "conflict": "Dangerous",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662957,
+    "planets": 4,
+    "moons": 2,
+    "planetNames": [
+      "Hida 57/C1",
+      "New Oswesl",
+      "Rebatloc XIX",
+      "Nodle U8"
+    ],
+    "moonNames": [
+      "Drushya Alpha",
+      "Miblethen"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-26T22:19"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-26T22:19"
+    },
+    "discoveries-1.jpg": {
+      "name": "Irbunike",
+      "planets": 4,
+      "moons": 2,
+      "planetNames": [
+        "Hida 57/C1",
+        "New Oswesl",
+        "Rebatloc XIX",
+        "Nodle U8"
+      ],
+      "moonNames": [
+        "Drushya Alpha",
+        "Miblethen"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Irbunike HTF",
+      "planets": 4,
+      "moons": 2,
+      "planetNames": [
+        "Hida 57/C1",
+        "New Oswesl",
+        "Rebatloc XIX",
+        "Nodle U8"
+      ],
+      "moonNames": [
+        "Drushya Alpha",
+        "Miblethen"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Irbunike",
+      "region": "Bevais",
+      "stellarClass": "G8p",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Irbunike HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G8p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Mercantile",
+      "wealth": "Balanced",
+      "conflict": "Dangerous",
+      "sellPercent": 72.8,
+      "buyPercent": -27.1,
+      "coreDistanceLy": 662957
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "2086F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0086"
+    }
+  }
+}

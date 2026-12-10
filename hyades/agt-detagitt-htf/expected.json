@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Detagitt HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1166F3545C3E",
+    "coordinates": "043D:0072:0D44:0166",
+    "region": "Bevais",
+    "stellarClass": "G8p",
+    "dominantLifeform": "Korvax",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662681,
+    "planets": 3,
+    "moons": 3,
+    "planetNames": [
+      "Lumouthg Sigma",
+      "Futt 88/F9",
+      "Trusan Prime"
+    ],
+    "moonNames": [
+      "Unstatz XI",
+      "Oadst Sigma",
+      "Magg Tau"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T22:18"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T22:18"
+    },
+    "discoveries-1.jpg": {
+      "name": "Detagitt",
+      "planets": 3,
+      "moons": 3,
+      "planetNames": [
+        "Lumouthg Sigma",
+        "Futt 88/F9",
+        "Trusan Prime"
+      ],
+      "moonNames": [
+        "Unstatz XI",
+        "Oadst Sigma",
+        "Magg Tau"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Detagitt HTF",
+      "planets": 3,
+      "moons": 3,
+      "planetNames": [
+        "Lumouthg Sigma",
+        "Futt 88/F9",
+        "Trusan Prime"
+      ],
+      "moonNames": [
+        "Unstatz XI",
+        "Oadst Sigma",
+        "Magg Tau"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Detagitt",
+      "region": "Bevais",
+      "stellarClass": "G8p",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Detagitt HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G8p",
+      "water": true,
+      "dissonant": false,
+      "unreadable": [
+        "dominantLifeform",
+        "economy",
+        "wealth",
+        "sellPercent",
+        "buyPercent",
+        "conflict"
+      ],
+      "note": "The panel is minimised: only the name, region and class line show",
+      "coreDistanceLy": 662681
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1166F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0166"
+    }
+  }
+}

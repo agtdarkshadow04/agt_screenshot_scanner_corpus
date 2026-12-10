@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Uefuku ETF",
+    "galaxy": "Eissentam",
+    "portalAddress": "111AF9004001",
+    "coordinates": "0800:0078:0803:011A",
+    "region": "Stvard",
+    "stellarClass": "F2p",
+    "dominantLifeform": "Korvax",
+    "economy": "Mercantile",
+    "wealth": "Promising",
+    "sellPercent": 50.0,
+    "buyPercent": -23.6,
+    "conflict": "Sporadic",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 3180,
+    "planets": 4,
+    "moons": 0,
+    "planetNames": [
+      "Ajimi 57/Y6",
+      "Roteme Beta",
+      "Yutosige A6",
+      "Otte"
+    ],
+    "moonNames": [],
+    "discoverer": "Bufalo04",
+    "discoveredAt": "2017-11-05T10:59"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "Bufalo04",
+      "discoveredAt": "2017-11-05T10:59"
+    },
+    "discoveries-1.png": {
+      "name": "AGT Uefuku ETF",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Ajimi 57/Y6",
+        "Roteme Beta",
+        "Yutosige A6",
+        "Otte"
+      ],
+      "moonNames": []
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "AGT Uefuku ETF",
+      "galaxy": "Eissentam",
+      "region": "Stvard",
+      "stellarClass": "F2p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Mercantile",
+      "wealth": "Promising",
+      "conflict": "Sporadic",
+      "sellPercent": 50.0,
+      "buyPercent": -23.6,
+      "coreDistanceLy": 3180
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "111AF9004001",
+      "galaxy": "Eissentam"
+    },
+    "photo-mode-2.png": {
+      "portalAddress": "111AF9004001",
+      "galaxy": "Eissentam"
+    }
+  }
+}

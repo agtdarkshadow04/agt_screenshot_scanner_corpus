@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Radlagfre HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "10F5F3545C3E",
+    "coordinates": "043D:0072:0D44:00F5",
+    "region": "Bevais",
+    "stellarClass": "F8pf",
+    "dominantLifeform": "Vy'keen",
+    "economy": "High Tech",
+    "wealth": "Declining",
+    "sellPercent": 73.2,
+    "buyPercent": -21.2,
+    "conflict": "Lawless",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662879,
+    "planets": 5,
+    "moons": 1,
+    "planetNames": [
+      "Umies XV",
+      "Maez 76/U3",
+      "Zini",
+      "Hidak 39/V6",
+      "Enley"
+    ],
+    "moonNames": [
+      "Nugulum H29"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T17:42"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T17:42"
+    },
+    "discoveries-1.jpg": {
+      "name": "Radlagfre",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Umies XV",
+        "Maez 76/U3",
+        "Zini",
+        "Hidak 39/V6",
+        "Enley"
+      ],
+      "moonNames": [
+        "Nugulum H29"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Radlagfre HTF",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Umies XV",
+        "Maez 76/U3",
+        "Zini",
+        "Hidak 39/V6",
+        "Enley"
+      ],
+      "moonNames": [
+        "Nugulum H29"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Radlagfre",
+      "region": "Bevais",
+      "stellarClass": "F8pf",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Radlagfre HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F8pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "High Tech",
+      "wealth": "Declining",
+      "conflict": "Lawless",
+      "sellPercent": 73.2,
+      "buyPercent": -21.2,
+      "coreDistanceLy": 662879
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "10F5F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:00F5"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Prundu-Res HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1187F3545C3E",
+    "coordinates": "043D:0072:0D44:0187",
+    "region": "Bevais",
+    "stellarClass": "B8p",
+    "dominantLifeform": "Korvax",
+    "economy": "Scientific",
+    "wealth": "Satisfactory",
+    "sellPercent": 75.2,
+    "buyPercent": -17.3,
+    "conflict": "Stable",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662679,
+    "planets": 3,
+    "moons": 0,
+    "planetNames": [
+      "Numag 52/X7",
+      "Miki 65/M7",
+      "Axtede"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:27"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:27"
+    },
+    "discoveries-1.jpg": {
+      "name": "Prundu-Res",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Numag 52/X7",
+        "Miki 65/M7",
+        "Axtede"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Prundu-Res HTF",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Numag 52/X7",
+        "Miki 65/M7",
+        "Axtede"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Prundu-Res",
+      "region": "Bevais",
+      "stellarClass": "B8p",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Prundu-Res HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "B8p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Scientific",
+      "wealth": "Satisfactory",
+      "conflict": "Stable",
+      "sellPercent": 75.2,
+      "buyPercent": -17.3,
+      "coreDistanceLy": 662679
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1187F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0187"
+    }
+  }
+}

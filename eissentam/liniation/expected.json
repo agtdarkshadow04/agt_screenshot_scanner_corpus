@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Liniation ETF",
+    "galaxy": "Eissentam",
+    "portalAddress": "11A8F3009FFE",
+    "coordinates": "07FD:0072:0808:01A8",
+    "region": "Nehsie",
+    "status": "abandoned",
+    "stellarClass": "B7pf",
+    "dominantLifeform": "Gek",
+    "sellPercent": 70.6,
+    "buyPercent": -14.7,
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 6310,
+    "planets": 2,
+    "moons": 0,
+    "planetNames": [
+      "Middlese",
+      "Gooleswo"
+    ],
+    "moonNames": [],
+    "discoverer": "AnimalCrackr#374",
+    "discoveredAt": "2026-08-11T19:18"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "AnimalCrackr#374",
+      "discoveredAt": "2026-08-11T19:18"
+    },
+    "discoveries-1.png": {
+      "name": "AGT Liniation ETF",
+      "planets": 2,
+      "moons": 0,
+      "planetNames": [
+        "Middlese",
+        "Gooleswo"
+      ],
+      "moonNames": []
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "Liniation",
+      "galaxy": "Eissentam",
+      "region": "Nehsie",
+      "stellarClass": "B7pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "sellPercent": 70.6,
+      "buyPercent": -14.7,
+      "coreDistanceLy": 6310,
+      "note": "Taken before the rename reached the galaxy map"
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "11A8F3009FFE",
+      "galaxy": "Eissentam"
+    },
+    "photo-mode-2.png": {
+      "portalAddress": "11A8F3009FFE",
+      "galaxy": "Eissentam"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Kabindbi ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:0181",
+    "region": "Umuiri Cloud",
+    "stellarClass": "F1",
+    "dominantLifeform": "Korvax",
+    "economy": "Power Generation",
+    "wealth": "Balanced",
+    "sellPercent": 44.5,
+    "buyPercent": -25.3,
+    "conflict": "Medium",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662722,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-07-20T11:56"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-07-20T11:56"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Kabindbi ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "F1",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Power Generation",
+      "wealth": "Balanced",
+      "conflict": "Medium",
+      "sellPercent": 44.5,
+      "buyPercent": -25.3,
+      "coreDistanceLy": 662722
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0181"
+    }
+  }
+}

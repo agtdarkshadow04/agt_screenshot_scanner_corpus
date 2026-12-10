@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Opstusk-Ureyr III HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "10AFF3545C3E",
+    "coordinates": "043D:0072:0D44:00AF",
+    "region": "Bevais",
+    "stellarClass": "G7f",
+    "dominantLifeform": "Korvax",
+    "economy": "Scientific",
+    "wealth": "Satisfactory",
+    "sellPercent": 70.2,
+    "buyPercent": -16.0,
+    "conflict": "Stable",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662720,
+    "planets": 2,
+    "moons": 0,
+    "planetNames": [
+      "Isbrough Prime",
+      "New Logiumf"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T19:28"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T19:28"
+    },
+    "discoveries-1.jpg": {
+      "name": "Opstusk-Ureyr III",
+      "planets": 2,
+      "moons": 0,
+      "planetNames": [
+        "Isbrough Prime",
+        "New Logiumf"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "planets": 2,
+      "moons": 0,
+      "planetNames": [
+        "Isbrough Prime",
+        "New Logiumf"
+      ],
+      "moonNames": [],
+      "unreadable": [
+        "name"
+      ],
+      "note": "The header and the highlighted list row both scroll the long name; neither shows it whole"
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Opstusk-Ureyr III",
+      "region": "Bevais",
+      "stellarClass": "G7f",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Opstusk-Ureyr III HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G7f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Scientific",
+      "wealth": "Satisfactory",
+      "conflict": "Stable",
+      "sellPercent": 70.2,
+      "buyPercent": -16.0,
+      "coreDistanceLy": 662720
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "10AFF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:00AF"
+    }
+  }
+}

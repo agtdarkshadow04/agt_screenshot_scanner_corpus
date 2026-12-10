@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Nivolsky I HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "105EF3545C3E",
+    "coordinates": "043D:0072:0D44:005E",
+    "region": "Bevais",
+    "stellarClass": "G5pf",
+    "dominantLifeform": "Korvax",
+    "economy": "Manufacturing",
+    "wealth": "Adequate",
+    "sellPercent": 63.6,
+    "buyPercent": -11.5,
+    "conflict": "Testy",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662763,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Ukings Alpha",
+      "Yastowelwy Wasa",
+      "Kegne",
+      "Kroti Prime",
+      "Boni VIII",
+      "Etsug 86/T5"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-26T21:11"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-26T21:11"
+    },
+    "discoveries-1.jpg": {
+      "name": "Nivolsky I",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Ukings Alpha",
+        "Yastowelwy Wasa",
+        "Kegne",
+        "Kroti Prime",
+        "Boni VIII",
+        "Etsug 86/T5"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Nivolsky I HTF",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Ukings Alpha",
+        "Yastowelwy Wasa",
+        "Kegne",
+        "Kroti Prime",
+        "Boni VIII",
+        "Etsug 86/T5"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Nivolsky I",
+      "region": "Bevais",
+      "stellarClass": "G5pf",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Nivolsky I HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G5pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Manufacturing",
+      "wealth": "Adequate",
+      "conflict": "Testy",
+      "sellPercent": 63.6,
+      "buyPercent": -11.5,
+      "coreDistanceLy": 662763
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "105EF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:005E"
+    }
+  }
+}

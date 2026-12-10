@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Sasedde HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11ACF3545C3E",
+    "coordinates": "043D:0072:0D44:01AC",
+    "region": "Bevais",
+    "stellarClass": "F8",
+    "dominantLifeform": "Gek",
+    "economy": "Mining",
+    "wealth": "Wealthy",
+    "sellPercent": 72.8,
+    "buyPercent": -28.0,
+    "conflict": "Intermittent",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662671,
+    "planets": 2,
+    "moons": 2,
+    "planetNames": [
+      "Silvadus Tau",
+      "Hobornjo XVI"
+    ],
+    "moonNames": [
+      "Foweymo Futt",
+      "Mubrowney"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T22:46"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T22:46"
+    },
+    "discoveries-1.jpg": {
+      "name": "Sasedde",
+      "planets": 2,
+      "moons": 2,
+      "planetNames": [
+        "Silvadus Tau",
+        "Hobornjo XVI"
+      ],
+      "moonNames": [
+        "Foweymo Futt",
+        "Mubrowney"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Sasedde HTF",
+      "planets": 2,
+      "moons": 2,
+      "planetNames": [
+        "Silvadus Tau",
+        "Hobornjo XVI"
+      ],
+      "moonNames": [
+        "Foweymo Futt",
+        "Mubrowney"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Sasedde",
+      "region": "Bevais",
+      "stellarClass": "F8",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Sasedde HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F8",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Mining",
+      "wealth": "Wealthy",
+      "conflict": "Intermittent",
+      "sellPercent": 72.8,
+      "buyPercent": -28.0,
+      "coreDistanceLy": 662671
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11ACF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01AC"
+    }
+  }
+}

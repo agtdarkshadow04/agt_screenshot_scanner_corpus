@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Yebrinn-Obos ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:01DE",
+    "region": "Umuiri Cloud",
+    "stellarClass": "G1pf",
+    "dominantLifeform": "Gek",
+    "economy": "Power Generation",
+    "wealth": "Sustainable",
+    "sellPercent": 46.4,
+    "buyPercent": -14.1,
+    "conflict": "Boisterous",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662695,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-12-06T22:14"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-12-06T22:14"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Yebrinn-Obos ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "G1pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Power Generation",
+      "wealth": "Sustainable",
+      "conflict": "Boisterous",
+      "sellPercent": 46.4,
+      "buyPercent": -14.1,
+      "coreDistanceLy": 662695
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01DE"
+    }
+  }
+}

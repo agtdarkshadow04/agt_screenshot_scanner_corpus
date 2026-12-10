@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Marcus HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "10B5F3545C3E",
+    "coordinates": "043D:0072:0D44:00B5",
+    "region": "Bevais",
+    "stellarClass": "F8p",
+    "dominantLifeform": "Gek",
+    "economy": "Power Generation",
+    "wealth": "Balanced",
+    "sellPercent": 72.8,
+    "buyPercent": -27.2,
+    "conflict": "Dangerous",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662768,
+    "planets": 4,
+    "moons": 2,
+    "planetNames": [
+      "Ediadus E44",
+      "Sidonicos",
+      "Aquay XVIII",
+      "New Iggle"
+    ],
+    "moonNames": [
+      "Ikiku 27/O4",
+      "Irechwol Uresh"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T02:44"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T02:44"
+    },
+    "discoveries-1.jpg": {
+      "name": "Marcus",
+      "planets": 4,
+      "moons": 2,
+      "planetNames": [
+        "Ediadus E44",
+        "Sidonicos",
+        "Aquay XVIII",
+        "New Iggle"
+      ],
+      "moonNames": [
+        "Ikiku 27/O4",
+        "Irechwol Uresh"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Marcus HTF",
+      "planets": 4,
+      "moons": 2,
+      "planetNames": [
+        "Ediadus E44",
+        "Sidonicos",
+        "Aquay XVIII",
+        "New Iggle"
+      ],
+      "moonNames": [
+        "Ikiku 27/O4",
+        "Irechwol Uresh"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Marcus",
+      "region": "Bevais",
+      "stellarClass": "F8p",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Marcus HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F8p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Power Generation",
+      "wealth": "Balanced",
+      "conflict": "Dangerous",
+      "sellPercent": 72.8,
+      "buyPercent": -27.2,
+      "coreDistanceLy": 662768
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "10B5F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:00B5"
+    }
+  }
+}

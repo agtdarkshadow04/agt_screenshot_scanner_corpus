@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Artissaa ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:0060",
+    "region": "Umuiri Cloud",
+    "stellarClass": "G6f",
+    "dominantLifeform": "Gek",
+    "economy": "Advanced Materials",
+    "wealth": "Sustainable",
+    "sellPercent": 65.6,
+    "buyPercent": -12.8,
+    "conflict": "Critical",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662695,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-12-04T12:27"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-12-04T12:27"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Artissaa ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "G6f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Advanced Materials",
+      "wealth": "Sustainable",
+      "conflict": "Critical",
+      "sellPercent": 65.6,
+      "buyPercent": -12.8,
+      "coreDistanceLy": 662695
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0060"
+    }
+  }
+}

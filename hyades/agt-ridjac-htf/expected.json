@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Ridjac HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11AAF3545C3E",
+    "coordinates": "043D:0072:0D44:01AA",
+    "region": "Bevais",
+    "stellarClass": "E1p",
+    "dominantLifeform": "Vy'keen",
+    "economy": "High Tech",
+    "wealth": "Balanced",
+    "sellPercent": 77.9,
+    "buyPercent": -26.1,
+    "conflict": "Low",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662701,
+    "planets": 2,
+    "moons": 0,
+    "planetNames": [
+      "Eporpus VIII",
+      "Eadlino Tusues"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:55"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:55"
+    },
+    "discoveries-1.jpg": {
+      "name": "Ridjac",
+      "planets": 2,
+      "moons": 0,
+      "planetNames": [
+        "Eporpus VIII",
+        "Eadlino Tusues"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Ridjac HTF",
+      "planets": 2,
+      "moons": 0,
+      "planetNames": [
+        "Eporpus VIII",
+        "Eadlino Tusues"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Ridjac",
+      "region": "Bevais",
+      "stellarClass": "E1p",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Ridjac HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "E1p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "High Tech",
+      "wealth": "Balanced",
+      "conflict": "Low",
+      "sellPercent": 77.9,
+      "buyPercent": -26.1,
+      "coreDistanceLy": 662701
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11AAF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01AA"
+    }
+  }
+}

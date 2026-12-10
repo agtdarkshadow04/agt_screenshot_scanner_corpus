@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Ifiche HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "116AF3545C3E",
+    "coordinates": "043D:0072:0D44:016A",
+    "region": "Bevais",
+    "status": "uncharted",
+    "stellarClass": "B9",
+    "dominantLifeform": "None",
+    "sellPercent": 79.5,
+    "buyPercent": -19.3,
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662668,
+    "planets": 3,
+    "moons": 0,
+    "planetNames": [
+      "Sefinaxo",
+      "Ualabollip Appo",
+      "Rekbuymono L2"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T22:42"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T22:42"
+    },
+    "discoveries-1.jpg": {
+      "name": "Ifiche",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Sefinaxo",
+        "Ualabollip Appo",
+        "Rekbuymono L2"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Ifiche HTF",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Sefinaxo",
+        "Ualabollip Appo",
+        "Rekbuymono L2"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Ifiche",
+      "region": "Bevais",
+      "stellarClass": "B9",
+      "dominantLifeform": "None",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Ifiche HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "B9",
+      "water": true,
+      "dissonant": false,
+      "sellPercent": 79.5,
+      "buyPercent": -19.3,
+      "coreDistanceLy": 662668
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "116AF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:016A"
+    }
+  }
+}

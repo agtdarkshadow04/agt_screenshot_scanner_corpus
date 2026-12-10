@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Michiz ETF",
+    "galaxy": "Eissentam",
+    "portalAddress": "1112F9004001",
+    "coordinates": "0800:0078:0803:0112",
+    "region": "Stvard",
+    "stellarClass": "G0p",
+    "dominantLifeform": "Korvax",
+    "economy": "Scientific",
+    "wealth": "Promising",
+    "sellPercent": 42.7,
+    "buyPercent": -23.1,
+    "conflict": "At War",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 3140,
+    "planets": 5,
+    "moons": 1,
+    "planetNames": [
+      "Basit O50",
+      "Negton Delta",
+      "Iopiaein Alpha",
+      "Ilmadeo",
+      "Yavallock Omega"
+    ],
+    "moonNames": [
+      "Ensted"
+    ],
+    "discoverer": "Bufalo04",
+    "discoveredAt": "2017-10-28T20:54"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "Bufalo04",
+      "discoveredAt": "2017-10-28T20:54"
+    },
+    "discoveries-1.png": {
+      "name": "AGT Michiz ETF",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Basit O50",
+        "Negton Delta",
+        "Iopiaein Alpha",
+        "Ilmadeo",
+        "Yavallock Omega"
+      ],
+      "moonNames": [
+        "Ensted"
+      ]
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "AGT Michiz ETF",
+      "galaxy": "Eissentam",
+      "region": "Stvard",
+      "stellarClass": "G0p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Scientific",
+      "wealth": "Promising",
+      "conflict": "At War",
+      "sellPercent": 42.7,
+      "buyPercent": -23.1,
+      "coreDistanceLy": 3140
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "1112F9004001",
+      "galaxy": "Eissentam"
+    }
+  }
+}

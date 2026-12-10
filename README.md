@@ -25,7 +25,7 @@ they are not removed.
 corpus.json
 ```
 
-- `<galaxy>`: `hyades`, `eissentam`, `isdoraijung`.
+- `<galaxy>`: `hyades`, `eissentam`, `isdoraijung`, `odyalutai`.
 - `<system-id>`: the system's name as the contributor's file named it, in lower case with hyphens. It is an
   identifier only: the name the game shows goes in the system's `expected.json`.
 - `<screen-type>`: one of the types below. `<n>` counts the screenshots of that type in the system, from 1, in
@@ -46,9 +46,9 @@ corpus.json
 
 One entry per screenshot: `path`, `originalName` (the contributor's file name), `galaxy`, `system`,
 `screenType`, `contributor`, `setup`, `width`, `height`, `crop` (a part of a screen, not a whole capture) and `use`:
-`test` and `train`; `train` only for crops, which the recognizer learns from but the reading pipeline is not tested
-on; empty for screen types the scanner does not read. `setups` holds each setup (platform, resolution, HUD scale,
-game version) and `contributors` when and how each contributor gave permission.
+`test` and `train`; `train` only for crops and for galaxy maps that show another system, which the recognizer learns
+from but the reading pipeline is not tested on; empty for screen types the scanner does not read. `setups` holds each setup (platform, resolution, HUD scale,
+game version, and the visor's `dateFormat` once known, such as `M/D/YYYY`) and `contributors` the galaxies each contributor's screenshots come from and when and how they gave permission.
 
 | Setup | Contributor | Screenshots |
 | --- | --- | ---: |
@@ -59,4 +59,40 @@ game version) and `contributors` when and how each contributor gave permission.
 
 All use the default HUD scale. The game versions vary; the HUD and its values are the same across them.
 
-Still to come: each system's `expected.json` (the values the scanner must read from each screenshot).
+## `expected.json`
+
+Each system's folder holds an `expected.json`: what the scanner must read from each screenshot, and the system's
+record. A screenshot lists only the fields its screen type is a source of (the app's `docs/PLAN.md` §4), as the
+screenshot shows them. `python3 tools/check_expected.py` checks every file (CI runs it).
+
+- `system`: the record, filled from the system's own screenshots by the plan's precedence. The name is the
+  current one (after any rename): the newest name any screenshot shows whole, from the galaxy map when the
+  discoveries page shows only an older name or scrolls the new one. It is left out when no screenshot shows the
+  current name whole.
+- `status` (in `system`): `abandoned` or `uncharted`, left out for a normal system. An Abandoned system's map
+  shows the race as "Korvax (Abandoned)" (`dominantLifeform` is the race), an Uncharted system's has no Race or
+  Conflict row. Both show the sell and buy percentages but no economy, wealth or conflict, so those are absent.
+- `screenshots`: one entry for every screenshot the corpus test uses (`use` includes `test`), by file name:
+  - the fields read from it, in the values below;
+  - `selected` (galaxy maps only): `current` (Current Location) or `visited` (Visited);
+  - `unreadable`: fields the screen should show but that are cut off or overlapped here; the scanner must leave
+    them empty, not guess;
+  - `note`: why a value differs from the record (an old name, a scrolling header), for people only.
+- **Galaxy maps:** a map counts for a system only when its panel shows that system, as "(Current Location)" or
+  "(Visited)". A map that shows another system has no entry, and its `use` in `corpus.json` is `["train"]`.
+
+| Field | Value |
+| --- | --- |
+| `name`, `region`, `discoverer` | Text exactly as shown |
+| `galaxy` | The galaxy's name without "Galaxy" (`Hyades`) |
+| `portalAddress` | 12 hex digits, planet index first, as captured (`10C5F3545C3E`) |
+| `coordinates` | The booster's `XXXX:YYYY:ZZZZ:SSSS`, without its letter prefix |
+| `stellarClass` | As shown (`G0f`, `M1pf`) |
+| `dominantLifeform` | `Gek`, `Korvax`, `Vy'keen` or `None` (the guide's "The Vy'keen" is `Vy'keen`) |
+| `economy`, `wealth`, `conflict` | The galaxy map's words (`Mining`, `Flourishing`, `Stable`) |
+| `sellPercent`, `buyPercent` | Numbers (`43.1`, `-15.0`) |
+| `water`, `dissonant` | `true` when the galaxy map's distance line shows Water or Dissonant, `false` when it is readable without |
+| `coreDistanceLy` | The light-years under the galaxy map's galaxy, an integer, from the system's own map. Approximate: it follows the map's view |
+| `planets`, `moons`, `planetNames`, `moonNames` | From the discoveries page |
+| `discoveredAt` | The visor's date and time as ISO 8601 without a time zone (`2026-06-18T02:55`), read in the setup's `dateFormat` (`corpus.json`) |
+

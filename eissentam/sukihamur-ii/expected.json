@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "system": {
+    "name": "Doggy DCLXIV",
+    "galaxy": "Eissentam",
+    "portalAddress": "11A9F9004001",
+    "coordinates": "0800:0078:0803:01A9",
+    "region": "Stvard",
+    "stellarClass": "F7pf",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Power Generation",
+    "wealth": "Medium Supply",
+    "sellPercent": 69.4,
+    "buyPercent": -19.9,
+    "conflict": "Fractious",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 3176,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Claren Tau",
+      "Chito 30/U4",
+      "Gata H27",
+      "Iamionn IV",
+      "Levanco Prime",
+      "Doggyworld 9"
+    ],
+    "moonNames": [],
+    "discoverer": "Doggy42",
+    "discoveredAt": "2017-11-06T21:39"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "Doggy42",
+      "discoveredAt": "2017-11-06T21:39"
+    },
+    "discoveries-1.png": {
+      "name": "Doggy DCLXIV",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Claren Tau",
+        "Chito 30/U4",
+        "Gata H27",
+        "Iamionn IV",
+        "Levanco Prime",
+        "Doggyworld 9"
+      ],
+      "moonNames": []
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "Doggy DCLXIV",
+      "galaxy": "Eissentam",
+      "region": "Stvard",
+      "stellarClass": "F7pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Power Generation",
+      "wealth": "Medium Supply",
+      "conflict": "Fractious",
+      "sellPercent": 69.4,
+      "buyPercent": -19.9,
+      "coreDistanceLy": 3176
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "11A9F9004001",
+      "galaxy": "Eissentam"
+    }
+  }
+}

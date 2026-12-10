@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Vudokum-Ribh HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "10D8F3545C3E",
+    "coordinates": "043D:0072:0D44:00D8",
+    "region": "Bevais",
+    "status": "uncharted",
+    "stellarClass": "M1pf",
+    "dominantLifeform": "None",
+    "sellPercent": 44.0,
+    "buyPercent": -27.7,
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662711,
+    "planets": 5,
+    "moons": 0,
+    "planetNames": [
+      "Hapet Minor",
+      "Yubar 57/Z6",
+      "Inoga 14/N7",
+      "Ephiumfi VIII",
+      "Yomonton"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T02:50"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T02:50"
+    },
+    "discoveries-1.jpg": {
+      "name": "Vudokum-Ribh",
+      "planets": 5,
+      "moons": 0,
+      "planetNames": [
+        "Hapet Minor",
+        "Yubar 57/Z6",
+        "Inoga 14/N7",
+        "Ephiumfi VIII",
+        "Yomonton"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Vudokum-Ribh HTF",
+      "planets": 5,
+      "moons": 0,
+      "planetNames": [
+        "Hapet Minor",
+        "Yubar 57/Z6",
+        "Inoga 14/N7",
+        "Ephiumfi VIII",
+        "Yomonton"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Vudokum-Ribh",
+      "region": "Bevais",
+      "stellarClass": "M1pf",
+      "dominantLifeform": "None",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Vudokum-Ribh HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "M1pf",
+      "water": true,
+      "dissonant": false,
+      "sellPercent": 44.0,
+      "buyPercent": -27.7,
+      "coreDistanceLy": 662711
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "10D8F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:00D8"
+    }
+  }
+}

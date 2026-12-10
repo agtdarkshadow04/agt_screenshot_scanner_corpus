@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Oncept-Ikeu XV HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "114FF3545C3E",
+    "coordinates": "043D:0072:0D44:014F",
+    "region": "Bevais",
+    "stellarClass": "G8p",
+    "dominantLifeform": "Gek",
+    "economy": "Manufacturing",
+    "wealth": "Medium Supply",
+    "sellPercent": 75.9,
+    "buyPercent": -17.6,
+    "conflict": "Perilous",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662709,
+    "planets": 3,
+    "moons": 0,
+    "planetNames": [
+      "Alphuse",
+      "Oanneath Q7",
+      "Cekbu Minor"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T04:07"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T04:07"
+    },
+    "discoveries-1.jpg": {
+      "name": "Oncept-Ikeu XV",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Alphuse",
+        "Oanneath Q7",
+        "Cekbu Minor"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Alphuse",
+        "Oanneath Q7",
+        "Cekbu Minor"
+      ],
+      "moonNames": [],
+      "unreadable": [
+        "name"
+      ],
+      "note": "The header and the highlighted list row both scroll the long name; neither shows it whole"
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Oncept-Ikeu XV",
+      "region": "Bevais",
+      "stellarClass": "G8p",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Oncept-Ikeu XV HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G8p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Manufacturing",
+      "wealth": "Medium Supply",
+      "conflict": "Perilous",
+      "sellPercent": 75.9,
+      "buyPercent": -17.6,
+      "coreDistanceLy": 662709
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "114FF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:014F"
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Invenina HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11C6F3545C3E",
+    "coordinates": "043D:0072:0D44:01C6",
+    "region": "Bevais",
+    "status": "abandoned",
+    "stellarClass": "O3pf",
+    "dominantLifeform": "Korvax",
+    "sellPercent": 52.4,
+    "buyPercent": -15.1,
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662769,
+    "planets": 3,
+    "moons": 1,
+    "planetNames": [
+      "Caim XIII",
+      "Ucrav IX",
+      "Oolespal VII"
+    ],
+    "moonNames": [
+      "Euthminu Aidor"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-26T19:44"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-26T19:44"
+    },
+    "discoveries-1.jpg": {
+      "name": "Invenina",
+      "planets": 3,
+      "moons": 1,
+      "planetNames": [
+        "Caim XIII",
+        "Ucrav IX",
+        "Oolespal VII"
+      ],
+      "moonNames": [
+        "Euthminu Aidor"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Invenina HTF",
+      "planets": 3,
+      "moons": 1,
+      "planetNames": [
+        "Caim XIII",
+        "Ucrav IX",
+        "Oolespal VII"
+      ],
+      "moonNames": [
+        "Euthminu Aidor"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Invenina",
+      "region": "Bevais",
+      "stellarClass": "O3pf",
+      "note": "Taken before the rename reached the exploration guide; an abandoned system's guide shows \"[EVACUATED]\" as its lifeform"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Invenina HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "O3pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "sellPercent": 52.4,
+      "buyPercent": -15.1,
+      "coreDistanceLy": 662769
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11C6F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01C6"
+    }
+  }
+}

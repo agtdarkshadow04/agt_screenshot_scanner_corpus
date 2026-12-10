@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Usmotr ETF",
+    "galaxy": "Eissentam",
+    "portalAddress": "1124F3009FFE",
+    "coordinates": "07FD:0072:0808:0124",
+    "region": "Nehsie",
+    "stellarClass": "F3f",
+    "dominantLifeform": "Gek",
+    "economy": "Mercantile",
+    "wealth": "Adequate",
+    "sellPercent": 55.3,
+    "buyPercent": -10.4,
+    "conflict": "Trivial",
+    "water": false,
+    "dissonant": false,
+    "coreDistanceLy": 6261,
+    "planets": 4,
+    "moons": 2,
+    "planetNames": [
+      "Lubilu",
+      "Yodra XIX",
+      "Ewisbe XVI",
+      "Anmats Rado"
+    ],
+    "moonNames": [
+      "Aftesham Q44",
+      "Bolli Prime"
+    ],
+    "discoverer": "Bufalo04",
+    "discoveredAt": "2020-11-21T05:56"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "Bufalo04",
+      "discoveredAt": "2020-11-21T05:56"
+    },
+    "discoveries-1.png": {
+      "name": "AGT Usmotr ETF",
+      "planets": 4,
+      "moons": 2,
+      "planetNames": [
+        "Lubilu",
+        "Yodra XIX",
+        "Ewisbe XVI",
+        "Anmats Rado"
+      ],
+      "moonNames": [
+        "Aftesham Q44",
+        "Bolli Prime"
+      ]
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "AGT Usmotr ETF",
+      "galaxy": "Eissentam",
+      "region": "Nehsie",
+      "stellarClass": "F3f",
+      "water": false,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Mercantile",
+      "wealth": "Adequate",
+      "conflict": "Trivial",
+      "sellPercent": 55.3,
+      "buyPercent": -10.4,
+      "coreDistanceLy": 6261
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "1124F3009FFE",
+      "galaxy": "Eissentam"
+    },
+    "photo-mode-2.png": {
+      "portalAddress": "1124F3009FFE",
+      "galaxy": "Eissentam"
+    }
+  }
+}

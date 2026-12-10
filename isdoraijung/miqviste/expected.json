@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Miqviste ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:0074",
+    "region": "Umuiri Cloud",
+    "stellarClass": "G9",
+    "dominantLifeform": "Korvax",
+    "economy": "Manufacturing",
+    "wealth": "Balanced",
+    "sellPercent": 79.5,
+    "buyPercent": -26.6,
+    "conflict": "Medium",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662650,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-08-22T01:24"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-08-22T01:24"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Miqviste ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "G9",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Manufacturing",
+      "wealth": "Balanced",
+      "conflict": "Medium",
+      "sellPercent": 79.5,
+      "buyPercent": -26.6,
+      "coreDistanceLy": 662650
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0074"
+    }
+  }
+}

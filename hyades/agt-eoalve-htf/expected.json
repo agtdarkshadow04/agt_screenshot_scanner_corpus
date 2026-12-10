@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Eoalve HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11D7F3545C3E",
+    "coordinates": "043D:0072:0D44:01D7",
+    "region": "Bevais",
+    "stellarClass": "G6f",
+    "dominantLifeform": "Korvax",
+    "economy": "Advanced Materials",
+    "wealth": "Declining",
+    "sellPercent": 66.3,
+    "buyPercent": -21.7,
+    "conflict": "Lawless",
+    "water": false,
+    "dissonant": false,
+    "coreDistanceLy": 662647,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Binockosbir",
+      "Gino 58/L5",
+      "Bewd Omega",
+      "Raksh II",
+      "Eelz Prime",
+      "Leywoo XV"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:49"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:49"
+    },
+    "discoveries-1.jpg": {
+      "name": "Eoalve",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Binockosbir",
+        "Gino 58/L5",
+        "Bewd Omega",
+        "Raksh II",
+        "Eelz Prime",
+        "Leywoo XV"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Eoalve HTF",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Binockosbir",
+        "Gino 58/L5",
+        "Bewd Omega",
+        "Raksh II",
+        "Eelz Prime",
+        "Leywoo XV"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Eoalve",
+      "region": "Bevais",
+      "stellarClass": "G6f",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Eoalve HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G6f",
+      "water": false,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Advanced Materials",
+      "wealth": "Declining",
+      "conflict": "Lawless",
+      "sellPercent": 66.3,
+      "buyPercent": -21.7,
+      "coreDistanceLy": 662647
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11D7F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01D7"
+    }
+  }
+}

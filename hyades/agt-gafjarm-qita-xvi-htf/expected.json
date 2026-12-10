@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Gafjarm-Qita XVI HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "117DF3545C3E",
+    "coordinates": "043D:0072:0D44:017D",
+    "region": "Bevais",
+    "stellarClass": "G1p",
+    "dominantLifeform": "Vy'keen",
+    "economy": "High Tech",
+    "wealth": "Black Market",
+    "sellPercent": 46.8,
+    "buyPercent": -11.1,
+    "conflict": "Pirate Controlled",
+    "water": false,
+    "dissonant": false,
+    "coreDistanceLy": 662702,
+    "planets": 3,
+    "moons": 0,
+    "planetNames": [
+      "Tasfo",
+      "Lioness XV",
+      "Hoot Beta"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T19:35"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T19:35"
+    },
+    "discoveries-1.jpg": {
+      "name": "Gafjarm-Qita XVI",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Tasfo",
+        "Lioness XV",
+        "Hoot Beta"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Tasfo",
+        "Lioness XV",
+        "Hoot Beta"
+      ],
+      "moonNames": [],
+      "unreadable": [
+        "name"
+      ],
+      "note": "The header and the highlighted list row both scroll the long name; neither shows it whole"
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Gafjarm-Qita XVI",
+      "region": "Bevais",
+      "stellarClass": "G1p",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Gafjarm-Qita XVI HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G1p",
+      "water": false,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "High Tech",
+      "wealth": "Black Market",
+      "conflict": "Pirate Controlled",
+      "sellPercent": 46.8,
+      "buyPercent": -11.1,
+      "coreDistanceLy": 662702
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "117DF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:017D"
+    }
+  }
+}

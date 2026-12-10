@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Raymmer XII HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "10D4F3545C3E",
+    "coordinates": "043D:0072:0D44:00D4",
+    "region": "Bevais",
+    "stellarClass": "F5pf",
+    "dominantLifeform": "Gek",
+    "economy": "Power Generation",
+    "wealth": "Black Market",
+    "sellPercent": 60.6,
+    "buyPercent": -14.4,
+    "conflict": "Pirate Controlled",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662707,
+    "planets": 2,
+    "moons": 0,
+    "planetNames": [
+      "Eziushi Beta",
+      "Ikir Prime"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T19:20"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T19:20"
+    },
+    "discoveries-1.jpg": {
+      "name": "Raymmer XII",
+      "planets": 2,
+      "moons": 0,
+      "planetNames": [
+        "Eziushi Beta",
+        "Ikir Prime"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Raymmer XII HTF",
+      "planets": 2,
+      "moons": 0,
+      "planetNames": [
+        "Eziushi Beta",
+        "Ikir Prime"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Raymmer XII",
+      "region": "Bevais",
+      "stellarClass": "F5pf",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Raymmer XII HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F5pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Power Generation",
+      "wealth": "Black Market",
+      "conflict": "Pirate Controlled",
+      "sellPercent": 60.6,
+      "buyPercent": -14.4,
+      "coreDistanceLy": 662707
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "10D4F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:00D4"
+    }
+  }
+}

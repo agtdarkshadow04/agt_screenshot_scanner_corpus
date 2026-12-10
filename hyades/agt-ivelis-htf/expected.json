@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Ivelis HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "109BF3545C3E",
+    "coordinates": "043D:0072:0D44:009B",
+    "region": "Bevais",
+    "status": "uncharted",
+    "stellarClass": "E1p",
+    "dominantLifeform": "None",
+    "sellPercent": 77.6,
+    "buyPercent": -26.0,
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662908,
+    "planets": 2,
+    "moons": 2,
+    "planetNames": [
+      "Exboras",
+      "Oxann Tau"
+    ],
+    "moonNames": [
+      "Evanah Minor",
+      "Gash 89/O3"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-26T21:57"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-26T21:57"
+    },
+    "discoveries-1.jpg": {
+      "name": "Ivelis",
+      "planets": 2,
+      "moons": 2,
+      "planetNames": [
+        "Exboras",
+        "Oxann Tau"
+      ],
+      "moonNames": [
+        "Evanah Minor",
+        "Gash 89/O3"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Ivelis HTF",
+      "planets": 2,
+      "moons": 2,
+      "planetNames": [
+        "Exboras",
+        "Oxann Tau"
+      ],
+      "moonNames": [
+        "Evanah Minor",
+        "Gash 89/O3"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Ivelis",
+      "region": "Bevais",
+      "stellarClass": "E1p",
+      "dominantLifeform": "None",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Ivelis HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "E1p",
+      "water": true,
+      "dissonant": false,
+      "sellPercent": 77.6,
+      "buyPercent": -26.0,
+      "coreDistanceLy": 662908
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "109BF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:009B"
+    }
+  }
+}

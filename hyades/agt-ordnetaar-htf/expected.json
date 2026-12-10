@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Ordnetaar HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1076F3545C3E",
+    "coordinates": "043D:0072:0D44:0076",
+    "region": "Bevais",
+    "stellarClass": "F6p",
+    "dominantLifeform": "Korvax",
+    "economy": "Scientific",
+    "wealth": "Satisfactory",
+    "sellPercent": 67.5,
+    "buyPercent": -16.4,
+    "conflict": "Stable",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662930,
+    "planets": 4,
+    "moons": 0,
+    "planetNames": [
+      "Rione",
+      "Wibiggle",
+      "Jerrash XV",
+      "Wilmashbe Nowa"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-26T22:16"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-26T22:16"
+    },
+    "discoveries-1.jpg": {
+      "name": "Ordnetaar",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Rione",
+        "Wibiggle",
+        "Jerrash XV",
+        "Wilmashbe Nowa"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Ordnetaar HTF",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Rione",
+        "Wibiggle",
+        "Jerrash XV",
+        "Wilmashbe Nowa"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Ordnetaar",
+      "region": "Bevais",
+      "stellarClass": "F6p",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Ordnetaar HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F6p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Scientific",
+      "wealth": "Satisfactory",
+      "conflict": "Stable",
+      "sellPercent": 67.5,
+      "buyPercent": -16.4,
+      "coreDistanceLy": 662930
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1076F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0076"
+    }
+  }
+}

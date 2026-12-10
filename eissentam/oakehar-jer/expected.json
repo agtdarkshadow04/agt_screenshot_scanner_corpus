@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "system": {
+    "name": "Doggy DCLXXII",
+    "galaxy": "Eissentam",
+    "portalAddress": "11ADF9004001",
+    "coordinates": "0800:0078:0803:01AD",
+    "region": "Stvard",
+    "stellarClass": "F2",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Manufacturing",
+    "wealth": "Sustainable",
+    "sellPercent": 51.0,
+    "buyPercent": -12.6,
+    "conflict": "Untroubled",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 3145,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Dusiarna Noomo",
+      "Anfor C25",
+      "Axentry Gaya",
+      "Nubri VIII",
+      "Kumbi XVIII",
+      "Helael"
+    ],
+    "moonNames": [],
+    "discoverer": "Doggy42",
+    "discoveredAt": "2017-11-08T19:19"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "Doggy42",
+      "discoveredAt": "2017-11-08T19:19"
+    },
+    "discoveries-1.png": {
+      "name": "Doggy DCLXXII",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Dusiarna Noomo",
+        "Anfor C25",
+        "Axentry Gaya",
+        "Nubri VIII",
+        "Kumbi XVIII",
+        "Helael"
+      ],
+      "moonNames": []
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "Doggy DCLXXII",
+      "galaxy": "Eissentam",
+      "region": "Stvard",
+      "stellarClass": "F2",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Manufacturing",
+      "wealth": "Sustainable",
+      "conflict": "Untroubled",
+      "sellPercent": 51.0,
+      "buyPercent": -12.6,
+      "coreDistanceLy": 3145
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "11ADF9004001",
+      "galaxy": "Eissentam"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "system": {
+    "galaxy": "Hyades",
+    "portalAddress": "1FD3F3545C3E",
+    "coordinates": "043D:0072:0D44:0FD3",
+    "stellarClass": "F6f",
+    "dominantLifeform": "Vy'keen",
+    "planets": 4,
+    "moons": 0,
+    "planetNames": [
+      "Tarqeqc Delta",
+      "Ewelwayn Beta",
+      "Irsk III",
+      "Hecto Major"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-27T01:17"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-27T01:17"
+    },
+    "discoveries-1.jpg": {
+      "name": "Furfisja IX",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Tarqeqc Delta",
+        "Ewelwayn Beta",
+        "Irsk III",
+        "Hecto Major"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Tarqeqc Delta",
+        "Ewelwayn Beta",
+        "Irsk III",
+        "Hecto Major"
+      ],
+      "moonNames": [],
+      "unreadable": [
+        "name"
+      ],
+      "note": "The header and the highlighted list row both scroll the long name; neither shows it whole"
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Furfisja IX",
+      "stellarClass": "F6f",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide; the region shows as \"???????\", which the scanner leaves empty"
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1FD3F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0FD3"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Lukert-Uktya HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "118EF3545C3E",
+    "coordinates": "043D:0072:0D44:018E",
+    "region": "Bevais",
+    "stellarClass": "F2p",
+    "dominantLifeform": "Korvax",
+    "economy": "Manufacturing",
+    "wealth": "Sustainable",
+    "sellPercent": 48.2,
+    "buyPercent": -12.6,
+    "conflict": "Critical",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662679,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Pluto",
+      "Riple Sigma",
+      "Seysthe Y14",
+      "Rixhamil Oish",
+      "Goretynem Mebok",
+      "Letenham"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-29T00:03"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-29T00:03"
+    },
+    "discoveries-1.jpg": {
+      "name": "Lukert-Uktya",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Pluto",
+        "Riple Sigma",
+        "Seysthe Y14",
+        "Rixhamil Oish",
+        "Goretynem Mebok",
+        "Letenham"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Lukert-Uktya HTF",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Pluto",
+        "Riple Sigma",
+        "Seysthe Y14",
+        "Rixhamil Oish",
+        "Goretynem Mebok",
+        "Letenham"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Lukert-Uktya",
+      "region": "Bevais",
+      "stellarClass": "F2p",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Lukert-Uktya HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F2p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Manufacturing",
+      "wealth": "Sustainable",
+      "conflict": "Critical",
+      "sellPercent": 48.2,
+      "buyPercent": -12.6,
+      "coreDistanceLy": 662679
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "118EF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:018E"
+    }
+  }
+}

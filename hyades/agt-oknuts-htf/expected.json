@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Oknuts HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "103AF3545C3E",
+    "coordinates": "043D:0072:0D44:003A",
+    "region": "Bevais",
+    "stellarClass": "G4",
+    "dominantLifeform": "Korvax",
+    "economy": "High Tech",
+    "wealth": "Satisfactory",
+    "sellPercent": 58.0,
+    "buyPercent": -17.1,
+    "conflict": "Unruly",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662789,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Severusa R12",
+      "Apst",
+      "Bost V",
+      "Raguerquar Naha",
+      "Dach 35/O6",
+      "Atfiells XVI"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T16:54"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T16:54"
+    },
+    "discoveries-1.jpg": {
+      "name": "Oknuts",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Severusa R12",
+        "Apst",
+        "Bost V",
+        "Raguerquar Naha",
+        "Dach 35/O6",
+        "Atfiells XVI"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Oknuts HTF",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Severusa R12",
+        "Apst",
+        "Bost V",
+        "Raguerquar Naha",
+        "Dach 35/O6",
+        "Atfiells XVI"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Oknuts",
+      "region": "Bevais",
+      "stellarClass": "G4",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Oknuts HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G4",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "High Tech",
+      "wealth": "Satisfactory",
+      "conflict": "Unruly",
+      "sellPercent": 58.0,
+      "buyPercent": -17.1,
+      "coreDistanceLy": 662789
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "103AF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:003A"
+    }
+  }
+}

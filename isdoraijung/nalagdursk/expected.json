@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Nalagdursk ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:0185",
+    "region": "Umuiri Cloud",
+    "stellarClass": "G0",
+    "dominantLifeform": "Vy'keen",
+    "economy": "High Tech",
+    "wealth": "Balanced",
+    "sellPercent": 43.6,
+    "buyPercent": -26.7,
+    "conflict": "Medium",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662615,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-07-14T17:58"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-07-14T17:58"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Nalagdursk ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "G0",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "High Tech",
+      "wealth": "Balanced",
+      "conflict": "Medium",
+      "sellPercent": 43.6,
+      "buyPercent": -26.7,
+      "coreDistanceLy": 662615
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0185"
+    }
+  }
+}

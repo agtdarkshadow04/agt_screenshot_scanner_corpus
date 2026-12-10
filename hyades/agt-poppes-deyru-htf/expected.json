@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Poppes-Deyru HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "10B9F3545C3E",
+    "coordinates": "043D:0072:0D44:00B9",
+    "region": "Bevais",
+    "stellarClass": "G5pf",
+    "dominantLifeform": "Gek",
+    "economy": "Mercantile",
+    "wealth": "Black Market",
+    "sellPercent": 60.2,
+    "buyPercent": -15.8,
+    "conflict": "Pirate Controlled",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662908,
+    "planets": 4,
+    "moons": 0,
+    "planetNames": [
+      "Osantag Minor",
+      "Romu",
+      "Mytilliu Ibuy",
+      "Ezhig XIX"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T17:48"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T17:48"
+    },
+    "discoveries-1.jpg": {
+      "name": "Poppes-Deyru",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Osantag Minor",
+        "Romu",
+        "Mytilliu Ibuy",
+        "Ezhig XIX"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Poppes-Deyru HTF",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Osantag Minor",
+        "Romu",
+        "Mytilliu Ibuy",
+        "Ezhig XIX"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Poppes-Deyru",
+      "region": "Bevais",
+      "stellarClass": "G5pf",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Poppes-Deyru HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G5pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Mercantile",
+      "wealth": "Black Market",
+      "conflict": "Pirate Controlled",
+      "sellPercent": 60.2,
+      "buyPercent": -15.8,
+      "coreDistanceLy": 662908
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "10B9F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:00B9"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Lufossif HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1104F3545C3E",
+    "coordinates": "043D:0072:0D44:0104",
+    "region": "Bevais",
+    "stellarClass": "G9p",
+    "dominantLifeform": "Korvax",
+    "economy": "Mining",
+    "wealth": "Satisfactory",
+    "sellPercent": 78.7,
+    "buyPercent": -15.2,
+    "conflict": "Stable",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662688,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Ciusalku Dakam",
+      "Ofias V",
+      "Twhisto Prime",
+      "Halustaipes Rigu",
+      "Gomeda Gamma",
+      "Ruok 83/F2"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:03"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:03"
+    },
+    "discoveries-1.jpg": {
+      "name": "Lufossif",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Ciusalku Dakam",
+        "Ofias V",
+        "Twhisto Prime",
+        "Halustaipes Rigu",
+        "Gomeda Gamma",
+        "Ruok 83/F2"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Lufossif HTF",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Ciusalku Dakam",
+        "Ofias V",
+        "Twhisto Prime",
+        "Halustaipes Rigu",
+        "Gomeda Gamma",
+        "Ruok 83/F2"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Lufossif",
+      "region": "Bevais",
+      "stellarClass": "G9p",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Lufossif HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G9p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Mining",
+      "wealth": "Satisfactory",
+      "conflict": "Stable",
+      "sellPercent": 78.7,
+      "buyPercent": -15.2,
+      "coreDistanceLy": 662688
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1104F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0104"
+    }
+  }
+}

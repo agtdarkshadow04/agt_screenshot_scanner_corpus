@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Lofalds-Anka HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "107DF3545C3E",
+    "coordinates": "043D:0072:0D44:007D",
+    "region": "Bevais",
+    "stellarClass": "F5p",
+    "dominantLifeform": "Korvax",
+    "economy": "Advanced Materials",
+    "wealth": "Sustainable",
+    "sellPercent": 64.0,
+    "buyPercent": -13.5,
+    "conflict": "Critical",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662982,
+    "planets": 2,
+    "moons": 0,
+    "planetNames": [
+      "Okin XI",
+      "Gogierl Minor"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T17:02"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T17:02"
+    },
+    "discoveries-1.jpg": {
+      "name": "Lofalds-Anka",
+      "planets": 2,
+      "moons": 0,
+      "planetNames": [
+        "Okin XI",
+        "Gogierl Minor"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Lofalds-Anka HTF",
+      "planets": 2,
+      "moons": 0,
+      "planetNames": [
+        "Okin XI",
+        "Gogierl Minor"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Lofalds-Anka",
+      "region": "Bevais",
+      "stellarClass": "F5p",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Lofalds-Anka HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F5p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Advanced Materials",
+      "wealth": "Sustainable",
+      "conflict": "Critical",
+      "sellPercent": 64.0,
+      "buyPercent": -13.5,
+      "coreDistanceLy": 662982
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "107DF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:007D"
+    }
+  }
+}

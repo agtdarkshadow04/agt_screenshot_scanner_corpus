@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "Veaush",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043C:0072:0D45:007A",
+    "region": "Inklem",
+    "stellarClass": "F3pf",
+    "dominantLifeform": "Gek",
+    "economy": "Manufacturing",
+    "wealth": "Satisfactory",
+    "sellPercent": 53.7,
+    "buyPercent": -15.7,
+    "conflict": "Alarming",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 663503,
+    "discoverer": "waghanstone",
+    "discoveredAt": "2025-11-28T10:38"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "waghanstone",
+      "discoveredAt": "2025-11-28T10:38"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "Veaush",
+      "galaxy": "Isdoraijung",
+      "region": "Inklem",
+      "stellarClass": "F3pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Manufacturing",
+      "wealth": "Satisfactory",
+      "conflict": "Alarming",
+      "sellPercent": 53.7,
+      "buyPercent": -15.7,
+      "coreDistanceLy": 663503
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043C:0072:0D45:007A"
+    }
+  }
+}

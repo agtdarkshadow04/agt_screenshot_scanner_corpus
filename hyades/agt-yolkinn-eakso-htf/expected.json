@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Yolkinn-Eakso HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11C9F3545C3E",
+    "coordinates": "043D:0072:0D44:01C9",
+    "region": "Bevais",
+    "stellarClass": "F0pf",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Power Generation",
+    "wealth": "Unsuccessful",
+    "sellPercent": 42.3,
+    "buyPercent": -12.0,
+    "conflict": "Trivial",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662768,
+    "planets": 5,
+    "moons": 1,
+    "planetNames": [
+      "Pasilb Major",
+      "Itfallas Rosas",
+      "Nishe XV",
+      "Daswi IV",
+      "Egessapi"
+    ],
+    "moonNames": [
+      "Yurnaeang"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-26T19:53"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-26T19:53"
+    },
+    "discoveries-1.jpg": {
+      "name": "Yolkinn-Eakso",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Pasilb Major",
+        "Itfallas Rosas",
+        "Nishe XV",
+        "Daswi IV",
+        "Egessapi"
+      ],
+      "moonNames": [
+        "Yurnaeang"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Yolkinn-Eakso HTF",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Pasilb Major",
+        "Itfallas Rosas",
+        "Nishe XV",
+        "Daswi IV",
+        "Egessapi"
+      ],
+      "moonNames": [
+        "Yurnaeang"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Yolkinn-Eakso",
+      "region": "Bevais",
+      "stellarClass": "F0pf",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Yolkinn-Eakso HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F0pf",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Power Generation",
+      "wealth": "Unsuccessful",
+      "conflict": "Trivial",
+      "sellPercent": 42.3,
+      "buyPercent": -12.0,
+      "coreDistanceLy": 662768
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11C9F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01C9"
+    }
+  }
+}

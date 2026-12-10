@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Peltofn XVIII HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11B2F3545C3E",
+    "coordinates": "043D:0072:0D44:01B2",
+    "region": "Bevais",
+    "stellarClass": "F7p",
+    "dominantLifeform": "Gek",
+    "economy": "Manufacturing",
+    "wealth": "Adequate",
+    "sellPercent": 70.8,
+    "buyPercent": -10.4,
+    "conflict": "Formidable",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662656,
+    "planets": 4,
+    "moons": 0,
+    "planetNames": [
+      "Hyas XVIII",
+      "Piosc XIII",
+      "New Gabriasu",
+      "Roznya IV"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:43"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:43"
+    },
+    "discoveries-1.jpg": {
+      "name": "Peltofn XVIII",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Hyas XVIII",
+        "Piosc XIII",
+        "New Gabriasu",
+        "Roznya IV"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Peltofn XVIII HTF",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Hyas XVIII",
+        "Piosc XIII",
+        "New Gabriasu",
+        "Roznya IV"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Peltofn XVIII",
+      "region": "Bevais",
+      "stellarClass": "F7p",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Peltofn XVIII HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F7p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Manufacturing",
+      "wealth": "Adequate",
+      "conflict": "Formidable",
+      "sellPercent": 70.8,
+      "buyPercent": -10.4,
+      "coreDistanceLy": 662656
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11B2F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01B2"
+    }
+  }
+}

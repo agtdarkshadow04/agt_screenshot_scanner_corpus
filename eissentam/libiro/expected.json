@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Libiro ETF",
+    "galaxy": "Eissentam",
+    "portalAddress": "119EF3009FFE",
+    "coordinates": "07FD:0072:0808:019E",
+    "region": "Nehsie",
+    "stellarClass": "G2f",
+    "dominantLifeform": "Korvax",
+    "economy": "Mining",
+    "wealth": "Satisfactory",
+    "sellPercent": 51.4,
+    "buyPercent": -16.8,
+    "conflict": "Unruly",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 6262,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Emak",
+      "Yadhabi Delta",
+      "Ebbie D28",
+      "Aieusie Yaza",
+      "Cottonsi Tau",
+      "Setou 50/X3"
+    ],
+    "moonNames": [],
+    "discoverer": "Bufalo04",
+    "discoveredAt": "2020-05-21T17:40"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "Bufalo04",
+      "discoveredAt": "2020-05-21T17:40"
+    },
+    "discoveries-1.png": {
+      "name": "AGT Libiro ETF",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Emak",
+        "Yadhabi Delta",
+        "Ebbie D28",
+        "Aieusie Yaza",
+        "Cottonsi Tau",
+        "Setou 50/X3"
+      ],
+      "moonNames": []
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "AGT Libiro ETF",
+      "galaxy": "Eissentam",
+      "region": "Nehsie",
+      "stellarClass": "G2f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Mining",
+      "wealth": "Satisfactory",
+      "conflict": "Unruly",
+      "sellPercent": 51.4,
+      "buyPercent": -16.8,
+      "coreDistanceLy": 6262
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "119EF3009FFE",
+      "galaxy": "Eissentam"
+    },
+    "photo-mode-2.png": {
+      "portalAddress": "119EF3009FFE",
+      "galaxy": "Eissentam"
+    }
+  }
+}

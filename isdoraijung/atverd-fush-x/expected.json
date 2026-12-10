@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Atverd-Fush X ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:01EE",
+    "region": "Umuiri Cloud",
+    "stellarClass": "F6p",
+    "dominantLifeform": "Gek",
+    "economy": "Mercantile",
+    "wealth": "Developing",
+    "sellPercent": 65.7,
+    "buyPercent": -22.0,
+    "conflict": "Unstable",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662706,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-08-20T01:57"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-08-20T01:57"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Atverd-Fush X ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "F6p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Mercantile",
+      "wealth": "Developing",
+      "conflict": "Unstable",
+      "sellPercent": 65.7,
+      "buyPercent": -22.0,
+      "coreDistanceLy": 662706
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01EE"
+    }
+  }
+}

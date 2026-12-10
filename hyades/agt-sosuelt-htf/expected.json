@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Sosuelt HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1173F3545C3E",
+    "coordinates": "043D:0072:0D44:0173",
+    "region": "Bevais",
+    "stellarClass": "F5",
+    "dominantLifeform": "Korvax",
+    "economy": "High Tech",
+    "wealth": "Black Market",
+    "sellPercent": 63.9,
+    "buyPercent": -25.4,
+    "conflict": "Pirate Controlled",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662904,
+    "planets": 2,
+    "moons": 0,
+    "planetNames": [
+      "Ioward VI",
+      "Hyon Tau"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T17:29"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T17:29"
+    },
+    "discoveries-1.jpg": {
+      "name": "Sosuelt",
+      "planets": 2,
+      "moons": 0,
+      "planetNames": [
+        "Ioward VI",
+        "Hyon Tau"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Sosuelt HTF",
+      "planets": 2,
+      "moons": 0,
+      "planetNames": [
+        "Ioward VI",
+        "Hyon Tau"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Sosuelt",
+      "region": "Bevais",
+      "stellarClass": "F5",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Sosuelt HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F5",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "High Tech",
+      "wealth": "Black Market",
+      "conflict": "Pirate Controlled",
+      "sellPercent": 63.9,
+      "buyPercent": -25.4,
+      "coreDistanceLy": 662904
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1173F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0173"
+    }
+  }
+}

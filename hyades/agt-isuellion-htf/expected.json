@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Isuellion HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11DBF3545C3E",
+    "coordinates": "043D:0072:0D44:01DB",
+    "region": "Bevais",
+    "stellarClass": "F4",
+    "dominantLifeform": "Korvax",
+    "economy": "Power Generation",
+    "wealth": "Promising",
+    "sellPercent": 56.4,
+    "buyPercent": -23.3,
+    "conflict": "Tranquil",
+    "water": false,
+    "dissonant": true,
+    "coreDistanceLy": 662660,
+    "planets": 5,
+    "moons": 1,
+    "planetNames": [
+      "Omchu XIV",
+      "Mani 47/W9",
+      "Raket VII",
+      "Oloceans XVIII",
+      "Denard Ikok"
+    ],
+    "moonNames": [
+      "Yonez 13/O3"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:46"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:46"
+    },
+    "discoveries-1.jpg": {
+      "name": "Isuellion",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Omchu XIV",
+        "Mani 47/W9",
+        "Raket VII",
+        "Oloceans XVIII",
+        "Denard Ikok"
+      ],
+      "moonNames": [
+        "Yonez 13/O3"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Isuellion HTF",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Omchu XIV",
+        "Mani 47/W9",
+        "Raket VII",
+        "Oloceans XVIII",
+        "Denard Ikok"
+      ],
+      "moonNames": [
+        "Yonez 13/O3"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Isuellion",
+      "region": "Bevais",
+      "stellarClass": "F4",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Isuellion HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F4",
+      "water": false,
+      "dissonant": true,
+      "dominantLifeform": "Korvax",
+      "economy": "Power Generation",
+      "wealth": "Promising",
+      "conflict": "Tranquil",
+      "sellPercent": 56.4,
+      "buyPercent": -23.3,
+      "coreDistanceLy": 662660
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11DBF3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01DB"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Uellee X ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:01A3",
+    "region": "Umuiri Cloud",
+    "status": "uncharted",
+    "stellarClass": "M6p",
+    "sellPercent": 64.2,
+    "buyPercent": -16.8,
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662652,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-08-15T00:54"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-08-15T00:54"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Uellee X ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "M6p",
+      "water": true,
+      "dissonant": false,
+      "sellPercent": 64.2,
+      "buyPercent": -16.8,
+      "coreDistanceLy": 662652
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01A3"
+    }
+  }
+}

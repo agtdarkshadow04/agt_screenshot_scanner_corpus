@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Griptu-Ino HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1192F3545C3E",
+    "coordinates": "043D:0072:0D44:0192",
+    "region": "Bevais",
+    "stellarClass": "G2",
+    "dominantLifeform": "Gek",
+    "economy": "Manufacturing",
+    "wealth": "Balanced",
+    "sellPercent": 49.2,
+    "buyPercent": -25.3,
+    "conflict": "Low",
+    "water": false,
+    "dissonant": true,
+    "coreDistanceLy": 662642,
+    "planets": 5,
+    "moons": 0,
+    "planetNames": [
+      "New Kidsgirad",
+      "Ernaren",
+      "Isshi 48/E5",
+      "Olumbus XI",
+      "Papian XIX"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T23:53"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T23:53"
+    },
+    "discoveries-1.jpg": {
+      "name": "Griptu-Ino",
+      "planets": 5,
+      "moons": 0,
+      "planetNames": [
+        "New Kidsgirad",
+        "Ernaren",
+        "Isshi 48/E5",
+        "Olumbus XI",
+        "Papian XIX"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Griptu-Ino HTF",
+      "planets": 5,
+      "moons": 0,
+      "planetNames": [
+        "New Kidsgirad",
+        "Ernaren",
+        "Isshi 48/E5",
+        "Olumbus XI",
+        "Papian XIX"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Griptu-Ino",
+      "region": "Bevais",
+      "stellarClass": "G2",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Griptu-Ino HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G2",
+      "water": false,
+      "dissonant": true,
+      "dominantLifeform": "Gek",
+      "economy": "Manufacturing",
+      "wealth": "Balanced",
+      "conflict": "Low",
+      "sellPercent": 49.2,
+      "buyPercent": -25.3,
+      "coreDistanceLy": 662642
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1192F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0192"
+    }
+  }
+}

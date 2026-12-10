@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Ardveist HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "10B6F3545C3E",
+    "coordinates": "043D:0072:0D44:00B6",
+    "region": "Bevais",
+    "status": "uncharted",
+    "stellarClass": "E6p",
+    "sellPercent": 74.1,
+    "buyPercent": -16.5,
+    "water": false,
+    "dissonant": true,
+    "coreDistanceLy": 662718,
+    "planets": 5,
+    "moons": 1,
+    "planetNames": [
+      "Heme J3",
+      "Ornus",
+      "Ritmouth Delta",
+      "Wendele Annon",
+      "Gaapo I19"
+    ],
+    "moonNames": [
+      "Vizepar O14"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T02:00"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T02:00"
+    },
+    "discoveries-1.jpg": {
+      "name": "AGT Ardveist HTF",
+      "planets": 5,
+      "moons": 1,
+      "planetNames": [
+        "Heme J3",
+        "Ornus",
+        "Ritmouth Delta",
+        "Wendele Annon",
+        "Gaapo I19"
+      ],
+      "moonNames": [
+        "Vizepar O14"
+      ]
+    },
+    "galaxy-map-6.jpg": {
+      "selected": "visited",
+      "name": "AGT Ardveist HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "E6p",
+      "water": false,
+      "dissonant": true,
+      "sellPercent": 74.1,
+      "buyPercent": -16.5,
+      "coreDistanceLy": 662718
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "10B6F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:00B6"
+    }
+  }
+}

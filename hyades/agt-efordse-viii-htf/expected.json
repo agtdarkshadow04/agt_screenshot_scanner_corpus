@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Efordse VIII HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1054F3545C3E",
+    "coordinates": "043D:0072:0D44:0054",
+    "region": "Bevais",
+    "stellarClass": "G3p",
+    "dominantLifeform": "Gek",
+    "economy": "Mining",
+    "wealth": "Struggling",
+    "sellPercent": 54.3,
+    "buyPercent": -29.9,
+    "conflict": "High",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662727,
+    "planets": 4,
+    "moons": 1,
+    "planetNames": [
+      "Paulin XVII",
+      "Teinjan VIII",
+      "Addo Alpha",
+      "Pagadell"
+    ],
+    "moonNames": [
+      "Suzannacup Suso"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T19:11"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T19:11"
+    },
+    "discoveries-1.jpg": {
+      "name": "Efordse VIII",
+      "planets": 4,
+      "moons": 1,
+      "planetNames": [
+        "Paulin XVII",
+        "Teinjan VIII",
+        "Addo Alpha",
+        "Pagadell"
+      ],
+      "moonNames": [
+        "Suzannacup Suso"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Efordse VIII HTF",
+      "planets": 4,
+      "moons": 1,
+      "planetNames": [
+        "Paulin XVII",
+        "Teinjan VIII",
+        "Addo Alpha",
+        "Pagadell"
+      ],
+      "moonNames": [
+        "Suzannacup Suso"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Efordse VIII",
+      "region": "Bevais",
+      "stellarClass": "G3p",
+      "dominantLifeform": "Gek",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Efordse VIII HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "G3p",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Gek",
+      "economy": "Mining",
+      "wealth": "Struggling",
+      "conflict": "High",
+      "sellPercent": 54.3,
+      "buyPercent": -29.9,
+      "coreDistanceLy": 662727
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1054F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0054"
+    }
+  }
+}

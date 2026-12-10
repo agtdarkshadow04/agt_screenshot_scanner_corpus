@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Ushino-Ebig VI ETF",
+    "galaxy": "Eissentam",
+    "portalAddress": "114BF9004001",
+    "coordinates": "0800:0078:0803:014B",
+    "region": "Stvard",
+    "stellarClass": "G5",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Scientific",
+    "wealth": "Adequate",
+    "sellPercent": 60.7,
+    "buyPercent": -12.3,
+    "conflict": "Trivial",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 3102,
+    "planets": 5,
+    "moons": 0,
+    "planetNames": [
+      "Musgate Beta",
+      "Uderesto Tau",
+      "Ronjotu Tau",
+      "Jeane Minor",
+      "Vonnongg Omega"
+    ],
+    "moonNames": [],
+    "discoverer": "Bufalo04",
+    "discoveredAt": "2017-11-09T05:42"
+  },
+  "screenshots": {
+    "analysis-visor-1.png": {
+      "discoverer": "Bufalo04",
+      "discoveredAt": "2017-11-09T05:42"
+    },
+    "discoveries-1.png": {
+      "name": "AGT Ushino-Ebig VI ETF",
+      "planets": 5,
+      "moons": 0,
+      "planetNames": [
+        "Musgate Beta",
+        "Uderesto Tau",
+        "Ronjotu Tau",
+        "Jeane Minor",
+        "Vonnongg Omega"
+      ],
+      "moonNames": []
+    },
+    "galaxy-map-1.png": {
+      "selected": "current",
+      "name": "AGT Ushino-Ebig VI ETF",
+      "galaxy": "Eissentam",
+      "region": "Stvard",
+      "stellarClass": "G5",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Scientific",
+      "wealth": "Adequate",
+      "conflict": "Trivial",
+      "sellPercent": 60.7,
+      "buyPercent": -12.3,
+      "coreDistanceLy": 3102
+    },
+    "photo-mode-1.png": {
+      "portalAddress": "114BF9004001",
+      "galaxy": "Eissentam"
+    }
+  }
+}

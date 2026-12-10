@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Biogra-Idutg XIV HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1107F3545C3E",
+    "coordinates": "043D:0072:0D44:0107",
+    "region": "Bevais",
+    "stellarClass": "F1f",
+    "dominantLifeform": "Korvax",
+    "economy": "Mining",
+    "wealth": "Sustainable",
+    "sellPercent": 46.3,
+    "buyPercent": -12.9,
+    "conflict": "Critical",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662700,
+    "planets": 6,
+    "moons": 0,
+    "planetNames": [
+      "Hawar Gamma",
+      "Padihamia Onma",
+      "Vetrosb Major",
+      "Ibai 29/I9",
+      "Tawag 40/V8",
+      "Iate IV"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:16"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:16"
+    },
+    "discoveries-1.jpg": {
+      "name": "Biogra-Idutg XIV",
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Hawar Gamma",
+        "Padihamia Onma",
+        "Vetrosb Major",
+        "Ibai 29/I9",
+        "Tawag 40/V8",
+        "Iate IV"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "planets": 6,
+      "moons": 0,
+      "planetNames": [
+        "Hawar Gamma",
+        "Padihamia Onma",
+        "Vetrosb Major",
+        "Ibai 29/I9",
+        "Tawag 40/V8",
+        "Iate IV"
+      ],
+      "moonNames": [],
+      "unreadable": [
+        "name"
+      ],
+      "note": "The header and the highlighted list row both scroll the long name; neither shows it whole"
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Biogra-Idutg XIV",
+      "region": "Bevais",
+      "stellarClass": "F1f",
+      "dominantLifeform": "Korvax",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-6.jpg": {
+      "selected": "current",
+      "name": "AGT Biogra-Idutg XIV HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F1f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "Mining",
+      "wealth": "Sustainable",
+      "conflict": "Critical",
+      "sellPercent": 46.3,
+      "buyPercent": -12.9,
+      "coreDistanceLy": 662700
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1107F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0107"
+    }
+  }
+}

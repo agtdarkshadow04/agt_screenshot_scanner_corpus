@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Ivredsfij HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "1149F3545C3E",
+    "coordinates": "043D:0072:0D44:0149",
+    "region": "Bevais",
+    "stellarClass": "F8f",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Power Generation",
+    "wealth": "Comfortable",
+    "sellPercent": 72.4,
+    "buyPercent": -29.2,
+    "conflict": "Peaceful",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662602,
+    "planets": 4,
+    "moons": 1,
+    "planetNames": [
+      "Rihami C31",
+      "New Sodusi",
+      "Emeleyew IX",
+      "Adtowne VI"
+    ],
+    "moonNames": [
+      "Alban"
+    ],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:30"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:30"
+    },
+    "discoveries-1.jpg": {
+      "name": "Ivredsfij",
+      "planets": 4,
+      "moons": 1,
+      "planetNames": [
+        "Rihami C31",
+        "New Sodusi",
+        "Emeleyew IX",
+        "Adtowne VI"
+      ],
+      "moonNames": [
+        "Alban"
+      ],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Ivredsfij HTF",
+      "planets": 4,
+      "moons": 1,
+      "planetNames": [
+        "Rihami C31",
+        "New Sodusi",
+        "Emeleyew IX",
+        "Adtowne VI"
+      ],
+      "moonNames": [
+        "Alban"
+      ]
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Ivredsfij",
+      "region": "Bevais",
+      "stellarClass": "F8f",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-6.jpg": {
+      "selected": "visited",
+      "name": "AGT Ivredsfij HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F8f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Power Generation",
+      "wealth": "Comfortable",
+      "conflict": "Peaceful",
+      "sellPercent": 72.4,
+      "buyPercent": -29.2,
+      "coreDistanceLy": 662602
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "1149F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0149"
+    }
+  }
+}

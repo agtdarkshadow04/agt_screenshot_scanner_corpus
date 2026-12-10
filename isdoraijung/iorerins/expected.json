@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Iorerins ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:01E9",
+    "region": "Umuiri Cloud",
+    "status": "uncharted",
+    "stellarClass": "K7p",
+    "sellPercent": 69.2,
+    "buyPercent": -21.4,
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662743,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-08-23T16:12"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-08-23T16:12"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Iorerins ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "K7p",
+      "water": true,
+      "dissonant": false,
+      "sellPercent": 69.2,
+      "buyPercent": -21.4,
+      "coreDistanceLy": 662743
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01E9"
+    }
+  }
+}

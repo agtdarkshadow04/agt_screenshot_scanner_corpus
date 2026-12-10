@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Gavelses ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:0100",
+    "region": "Umuiri Cloud",
+    "stellarClass": "G0f",
+    "dominantLifeform": "Korvax",
+    "economy": "High Tech",
+    "wealth": "Black Market",
+    "sellPercent": 43.4,
+    "buyPercent": -24.8,
+    "conflict": "Pirate Controlled",
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662950,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-07-08T01:34"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-07-08T01:34"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Gavelses ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "G0f",
+      "water": true,
+      "dissonant": false,
+      "dominantLifeform": "Korvax",
+      "economy": "High Tech",
+      "wealth": "Black Market",
+      "conflict": "Pirate Controlled",
+      "sellPercent": 43.4,
+      "buyPercent": -24.8,
+      "coreDistanceLy": 662950
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0100"
+    }
+  }
+}

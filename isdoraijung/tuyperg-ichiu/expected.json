@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Tuyperg-Ichiu ITF",
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:0035",
+    "region": "Umuiri Cloud",
+    "stellarClass": "F6pf",
+    "dominantLifeform": "Gek",
+    "economy": "Advanced Materials",
+    "wealth": "Comfortable",
+    "sellPercent": 66.7,
+    "buyPercent": -28.8,
+    "conflict": "Intermittent",
+    "water": false,
+    "dissonant": true,
+    "coreDistanceLy": 662758,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-07-21T23:21"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-07-21T23:21"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Tuyperg-Ichiu ITF",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "F6pf",
+      "water": false,
+      "dissonant": true,
+      "dominantLifeform": "Gek",
+      "economy": "Advanced Materials",
+      "wealth": "Comfortable",
+      "conflict": "Intermittent",
+      "sellPercent": 66.7,
+      "buyPercent": -28.8,
+      "coreDistanceLy": 662758
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:0035"
+    }
+  }
+}

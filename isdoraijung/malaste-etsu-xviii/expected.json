@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "system": {
+    "galaxy": "Isdoraijung",
+    "coordinates": "043D:0072:0D44:01ED",
+    "region": "Umuiri Cloud",
+    "stellarClass": "F5pf",
+    "dominantLifeform": "Gek",
+    "economy": "Manufacturing",
+    "wealth": "Comfortable",
+    "sellPercent": 62.7,
+    "buyPercent": -29.6,
+    "conflict": "High",
+    "water": false,
+    "dissonant": true,
+    "coreDistanceLy": 662621,
+    "discoverer": "Fulgre",
+    "discoveredAt": "2026-12-05T12:33"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Fulgre",
+      "discoveredAt": "2026-12-05T12:33"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "galaxy": "Isdoraijung",
+      "region": "Umuiri Cloud",
+      "stellarClass": "F5pf",
+      "water": false,
+      "dissonant": true,
+      "dominantLifeform": "Gek",
+      "economy": "Manufacturing",
+      "wealth": "Comfortable",
+      "conflict": "High",
+      "sellPercent": 62.7,
+      "buyPercent": -29.6,
+      "coreDistanceLy": 662621,
+      "unreadable": [
+        "name"
+      ],
+      "note": "The title scrolls the long name; it never shows whole"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01ED"
+    }
+  }
+}

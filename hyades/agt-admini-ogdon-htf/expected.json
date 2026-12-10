@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Admini-Ogdon HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "10C5F3545C3E",
+    "coordinates": "043D:0072:0D44:00C5",
+    "region": "Bevais",
+    "stellarClass": "G0f",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Mining",
+    "wealth": "Flourishing",
+    "sellPercent": 43.1,
+    "buyPercent": -15.0,
+    "conflict": "Stable",
+    "water": false,
+    "dissonant": false,
+    "coreDistanceLy": 662726,
+    "planets": 3,
+    "moons": 0,
+    "planetNames": [
+      "Ibata 17/G8",
+      "Ruleshupr",
+      "Roznyayeun Tahi"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T02:55"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T02:55"
+    },
+    "discoveries-1.jpg": {
+      "name": "Admini-Ogdon",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Ibata 17/G8",
+        "Ruleshupr",
+        "Roznyayeun Tahi"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Admini-Ogdon HTF",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Ibata 17/G8",
+        "Ruleshupr",
+        "Roznyayeun Tahi"
+      ],
+      "moonNames": [],
+      "note": "The header scrolls the long name; the highlighted list row shows it whole"
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Admini-Ogdon",
+      "region": "Bevais",
+      "stellarClass": "G0f",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-6.jpg": {
+      "selected": "current",
+      "name": "AGT Admini-Ogdon HTF",
+      "galaxy": "Hyades",
+      "stellarClass": "G0f",
+      "water": false,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Mining",
+      "wealth": "Flourishing",
+      "sellPercent": 43.1,
+      "buyPercent": -15.0,
+      "conflict": "Stable",
+      "coreDistanceLy": 662726,
+      "unreadable": [
+        "region"
+      ]
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "10C5F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:00C5"
+    }
+  }
+}

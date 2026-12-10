@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Tamask HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "11A1F3545C3E",
+    "coordinates": "043D:0072:0D44:01A1",
+    "region": "Bevais",
+    "status": "uncharted",
+    "stellarClass": "K4p",
+    "dominantLifeform": "None",
+    "sellPercent": 59.3,
+    "buyPercent": -25.5,
+    "water": true,
+    "dissonant": false,
+    "coreDistanceLy": 662599,
+    "planets": 3,
+    "moons": 0,
+    "planetNames": [
+      "Aifu 48/Q4",
+      "Yumirfort Prime",
+      "Bukab 34/G6"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-06-18T03:33"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-06-18T03:33"
+    },
+    "discoveries-1.jpg": {
+      "name": "Tamask",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Aifu 48/Q4",
+        "Yumirfort Prime",
+        "Bukab 34/G6"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Tamask HTF",
+      "planets": 3,
+      "moons": 0,
+      "planetNames": [
+        "Aifu 48/Q4",
+        "Yumirfort Prime",
+        "Bukab 34/G6"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Tamask",
+      "region": "Bevais",
+      "stellarClass": "K4p",
+      "dominantLifeform": "None",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-6.jpg": {
+      "selected": "current",
+      "name": "AGT Tamask HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "K4p",
+      "water": true,
+      "dissonant": false,
+      "sellPercent": 59.3,
+      "buyPercent": -25.5,
+      "coreDistanceLy": 662599
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "11A1F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:01A1"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "system": {
+    "name": "AGT Skranin-Roza HTF",
+    "galaxy": "Hyades",
+    "portalAddress": "10F7F3545C3E",
+    "coordinates": "043D:0072:0D44:00F7",
+    "region": "Bevais",
+    "stellarClass": "F9p",
+    "dominantLifeform": "Vy'keen",
+    "economy": "Manufacturing",
+    "wealth": "Sustainable",
+    "sellPercent": 77.6,
+    "buyPercent": -15.0,
+    "conflict": "Untroubled",
+    "water": false,
+    "dissonant": false,
+    "coreDistanceLy": 662742,
+    "planets": 4,
+    "moons": 0,
+    "planetNames": [
+      "Yedia",
+      "Oxeter",
+      "Enporend Major",
+      "Ropoin Omega"
+    ],
+    "moonNames": [],
+    "discoverer": "Lulu04223",
+    "discoveredAt": "2026-07-28T16:57"
+  },
+  "screenshots": {
+    "analysis-visor-1.jpg": {
+      "discoverer": "Lulu04223",
+      "discoveredAt": "2026-07-28T16:57"
+    },
+    "discoveries-1.jpg": {
+      "name": "Skranin-Roza",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Yedia",
+        "Oxeter",
+        "Enporend Major",
+        "Ropoin Omega"
+      ],
+      "moonNames": [],
+      "note": "Taken before the rename reached the discoveries page"
+    },
+    "discoveries-2.jpg": {
+      "name": "AGT Skranin-Roza HTF",
+      "planets": 4,
+      "moons": 0,
+      "planetNames": [
+        "Yedia",
+        "Oxeter",
+        "Enporend Major",
+        "Ropoin Omega"
+      ],
+      "moonNames": []
+    },
+    "exploration-guide-1.jpg": {
+      "name": "Skranin-Roza",
+      "region": "Bevais",
+      "stellarClass": "F9p",
+      "dominantLifeform": "Vy'keen",
+      "note": "Taken before the rename reached the exploration guide"
+    },
+    "galaxy-map-1.jpg": {
+      "selected": "current",
+      "name": "AGT Skranin-Roza HTF",
+      "galaxy": "Hyades",
+      "region": "Bevais",
+      "stellarClass": "F9p",
+      "water": false,
+      "dissonant": false,
+      "dominantLifeform": "Vy'keen",
+      "economy": "Manufacturing",
+      "wealth": "Sustainable",
+      "conflict": "Untroubled",
+      "sellPercent": 77.6,
+      "buyPercent": -15.0,
+      "coreDistanceLy": 662742
+    },
+    "photo-mode-1.jpg": {
+      "portalAddress": "10F7F3545C3E",
+      "galaxy": "Hyades"
+    },
+    "signal-booster-1.jpg": {
+      "coordinates": "043D:0072:0D44:00F7"
+    }
+  }
+}
